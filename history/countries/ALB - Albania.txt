@@ -53,3 +53,5 @@ add_ideas = { ALB_svea_debt ALB_landless_peasants ALB_malarial_swamps ALB_no_roa
 set_variable = { ALB_rome_debt = 30 }
 set_variable = { ALB_rome_prio = 1 }
 set_variable = { ALB_rome_repay = 0 }
+recruit_character = ALB_fan_noli
+recruit_character = ALB_fuad_i

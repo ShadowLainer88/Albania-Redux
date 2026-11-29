@@ -1,0 +1,61 @@
+add_namespace = ALB_regime
+
+country_event = {
+	id = ALB_regime.1
+	title = ALB_regime.1.t
+	desc = ALB_regime.1.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_regime.1.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_stab_p50_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.05 } } if = { limit = { has_idea = ALB_landless_peasants } remove_ideas = ALB_landless_peasants } }
+	option = { name = ALB_regime.1.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_ws_p50_tt hidden_effect = { add_to_variable = { ALB_st_ws = 0.05 } } custom_effect_tooltip = ALB_st_cons_p30_tt hidden_effect = { add_to_variable = { ALB_st_cons = 0.03 } } }
+}
+
+country_event = {
+	id = ALB_regime.2
+	title = ALB_regime.2.t
+	desc = ALB_regime.2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_regime.2.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_stab_p50_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.05 } } custom_effect_tooltip = ALB_st_pp_p30_tt hidden_effect = { add_to_variable = { ALB_st_pp = 0.03 } } }
+	option = { name = ALB_regime.2.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_def_p50_tt hidden_effect = { add_to_variable = { ALB_st_def = 0.05 } } custom_effect_tooltip = ALB_st_cons_p20_tt hidden_effect = { add_to_variable = { ALB_st_cons = 0.02 } } }
+}
+
+country_event = {
+	id = ALB_regime.3
+	title = ALB_regime.3.t
+	desc = ALB_regime.3.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_regime.3.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_stab_p50_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.05 } } custom_effect_tooltip = ALB_st_pp_p30_tt hidden_effect = { add_to_variable = { ALB_st_pp = 0.03 } } }
+	option = { name = ALB_regime.3.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_ws_p50_tt hidden_effect = { add_to_variable = { ALB_st_ws = 0.05 } } custom_effect_tooltip = ALB_st_atk_p30_tt hidden_effect = { add_to_variable = { ALB_st_atk = 0.03 } } }
+}
+
+country_event = {
+	id = ALB_regime.4
+	title = ALB_regime.4.t
+	desc = ALB_regime.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_regime.4.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_pp_p50_tt hidden_effect = { add_to_variable = { ALB_st_pp = 0.05 } } custom_effect_tooltip = ALB_st_stab_p30_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.03 } } }
+	option = { name = ALB_regime.4.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_org_p50_tt hidden_effect = { add_to_variable = { ALB_st_org = 0.05 } } custom_effect_tooltip = ALB_st_exp_p50_tt hidden_effect = { add_to_variable = { ALB_st_exp = 0.05 } } }
+}
+
+country_event = {
+	id = ALB_regime.5
+	title = ALB_regime.5.t
+	desc = ALB_regime.5.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_regime.5.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_debt_minus_10_tt hidden_effect = { add_to_variable = { ALB_rome_debt = -10 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } } custom_effect_tooltip = ALB_st_stab_p20_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.02 } } }
+	option = { name = ALB_regime.5.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_train_m100_tt hidden_effect = { add_to_variable = { ALB_st_train = -0.1 } } custom_effect_tooltip = ALB_st_org_p30_tt hidden_effect = { add_to_variable = { ALB_st_org = 0.03 } } }
+}
+
+country_event = {
+	id = ALB_regime.6
+	title = ALB_regime.6.t
+	desc = ALB_regime.6.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_regime.6.a ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_stab_p80_tt hidden_effect = { add_to_variable = { ALB_st_stab = 0.08 } } }
+	option = { name = ALB_regime.6.b ai_chance = { base = 50 } custom_effect_tooltip = ALB_st_atk_p50_tt hidden_effect = { add_to_variable = { ALB_st_atk = 0.05 } } custom_effect_tooltip = ALB_st_ws_p30_tt hidden_effect = { add_to_variable = { ALB_st_ws = 0.03 } } }
+}

@@ -1,0 +1,35 @@
+ALB_economy_dm = {
+	icon = GFX_idea_generic_economic_increase
+	enable = { always = yes }
+	production_speed_buildings_factor = ALB_dm_build
+	consumer_goods_factor = ALB_dm_cg
+	stability_factor = ALB_dm_stab
+	political_power_factor = ALB_dm_pp
+	research_speed_factor = ALB_dm_res
+	production_factory_efficiency_gain_factor = ALB_dm_eff
+	local_resources_factor = ALB_dm_resf
+	monthly_population = ALB_dm_pop
+	conscription_factor = ALB_dm_cons
+}
+
+ALB_state_dm = {
+	icon = GFX_idea_generic_pp_unity_bonus
+	enable = { always = yes }
+	stability_factor = ALB_st_stab
+	political_power_factor = ALB_st_pp
+	war_support_factor = ALB_st_ws
+	army_org_factor = ALB_st_org
+	army_attack_factor = ALB_st_atk
+	army_defence_factor = ALB_st_def
+	training_time_army_factor = ALB_st_train
+	conscription_factor = ALB_st_cons
+	experience_gain_army_factor = ALB_st_exp
+	research_speed_factor = ALB_st_res
+}
+
+ALB_rome_influence_dm = {
+	icon = GFX_idea_generic_economic_crisis
+	enable = { always = yes }
+	stability_factor = ALB_infl_stab
+	political_power_factor = ALB_infl_pp
+}

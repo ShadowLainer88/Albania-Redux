@@ -46,6 +46,7 @@ ALB_rome_monthly = {
 		if = { limit = { check_variable = { ALB_rome_prio = 1 } } add_to_variable = { ALB_rome_debt = 1 } } if = { limit = { check_variable = { ALB_rome_prio = 2 } } add_to_variable = { ALB_rome_debt = 3 } }
 		if = { limit = { check_variable = { ALB_rome_repay = 1 } } subtract_from_variable = { ALB_rome_debt = 2 } } if = { limit = { check_variable = { ALB_rome_repay = 2 } } subtract_from_variable = { ALB_rome_debt = 4 } } if = { limit = { check_variable = { ALB_rome_repay = 3 } } subtract_from_variable = { ALB_rome_debt = 6 } }
 		clamp_variable = { var = ALB_rome_debt min = 0 max = 100 }
+		set_variable = { ALB_infl_stab = ALB_rome_debt } multiply_variable = { ALB_infl_stab = -0.0015 } set_variable = { ALB_infl_pp = ALB_rome_debt } multiply_variable = { ALB_infl_pp = -0.002 }
 		if = { limit = { check_variable = { ALB_rome_debt < 10 } has_idea = ALB_svea_debt } remove_ideas = ALB_svea_debt }
 		if = {
 			limit = {
