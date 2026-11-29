@@ -1,0 +1,4 @@
+opinion_modifiers = {
+	ALB_friendly = { value = 20 }
+	ALB_hostile = { value = -30 }
+}

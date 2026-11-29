@@ -1,0 +1,281 @@
+add_namespace = ALB_diplo
+
+country_event = {
+	id = ALB_diplo.guarantee_yug0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.guarantee_yug0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 60 }
+		give_guarantee = FROM
+		FROM = { country_event = { id = ALB_diplo.guarantee_yug1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 40 }
+		FROM = { country_event = { id = ALB_diplo.guarantee_yug2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.guarantee_yug1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.guarantee_yug1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_political_power = 50 }
+}
+country_event = {
+	id = ALB_diplo.guarantee_yug2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.guarantee_yug2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_war_support = 0.05 }
+}
+
+country_event = {
+	id = ALB_diplo.guarantee_eng0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.guarantee_eng0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 50 }
+		give_guarantee = FROM
+		FROM = { country_event = { id = ALB_diplo.guarantee_eng1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 50 }
+		FROM = { country_event = { id = ALB_diplo.guarantee_eng2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.guarantee_eng1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.guarantee_eng1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_stability = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.guarantee_eng2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.guarantee_eng2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}
+
+country_event = {
+	id = ALB_diplo.support_ger0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.support_ger0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 60 }
+		
+		FROM = { country_event = { id = ALB_diplo.support_ger1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 40 }
+		FROM = { country_event = { id = ALB_diplo.support_ger2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.support_ger1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.support_ger1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = GER } army_experience = 10 }
+}
+country_event = {
+	id = ALB_diplo.support_ger2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.support_ger2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}
+
+country_event = {
+	id = ALB_diplo.support_sov0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.support_sov0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 70 }
+		
+		FROM = { country_event = { id = ALB_diplo.support_sov1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 30 }
+		FROM = { country_event = { id = ALB_diplo.support_sov2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.support_sov1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.support_sov1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 producer = SOV } add_equipment_to_stockpile = { type = artillery_equipment amount = 50 producer = SOV } }
+}
+country_event = {
+	id = ALB_diplo.support_sov2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.support_sov2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}
+
+country_event = {
+	id = ALB_diplo.crown_yug0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.crown_yug0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 30 }
+		FROM = { annex_country = { target = ROOT transfer_troops = yes } }
+		FROM = { country_event = { id = ALB_diplo.crown_yug1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 70 }
+		FROM = { country_event = { id = ALB_diplo.crown_yug2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.crown_yug1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.crown_yug1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_political_power = 100 add_stability = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.crown_yug2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.crown_yug2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad create_wargoal = { type = annex_everything target = YUG } add_war_support = 0.1 }
+}
+
+country_event = {
+	id = ALB_diplo.join_ger0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.join_ger0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 60 }
+		add_to_faction = FROM
+		FROM = { country_event = { id = ALB_diplo.join_ger1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 40 }
+		FROM = { country_event = { id = ALB_diplo.join_ger2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.join_ger1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.join_ger1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_stability = 0.05 add_war_support = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.join_ger2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.join_ger2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}
+
+country_event = {
+	id = ALB_diplo.join_sov0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.join_sov0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 70 }
+		add_to_faction = FROM
+		FROM = { country_event = { id = ALB_diplo.join_sov1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 30 }
+		FROM = { country_event = { id = ALB_diplo.join_sov2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.join_sov1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.join_sov1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_stability = 0.05 add_war_support = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.join_sov2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.join_sov2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}
+
+country_event = {
+	id = ALB_diplo.join_axis0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.join_axis0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 60 }
+		add_to_faction = FROM
+		FROM = { country_event = { id = ALB_diplo.join_axis1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 40 }
+		FROM = { country_event = { id = ALB_diplo.join_axis2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.join_axis1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.join_axis1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_stability = 0.05 add_war_support = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.join_axis2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.join_axis2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad add_political_power = 25 }
+}

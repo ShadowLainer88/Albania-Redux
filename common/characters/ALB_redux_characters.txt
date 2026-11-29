@@ -1,0 +1,12 @@
+characters = {
+	ALB_fan_noli = {
+		name = ALB_fan_noli
+		portraits = { civilian = { large = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds" } }
+		country_leader = { ideology = liberalism expire = "1965.1.1.1" traits = { } id = -1 }
+	}
+	ALB_fuad_i = {
+		name = ALB_fuad_i
+		portraits = { civilian = { large = GFX_portrait_egy_faud_i } }
+		country_leader = { ideology = despotism expire = "1965.1.1.1" traits = { } id = -1 }
+	}
+}

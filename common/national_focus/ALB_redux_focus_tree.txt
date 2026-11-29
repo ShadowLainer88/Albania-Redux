@@ -1,0 +1,2641 @@
+focus_tree = {
+	id = ALB_redux_focus_tree
+	country = {
+		factor = 0
+		modifier = { add = 10 original_tag = ALB }
+	}
+	default = no
+	reset_on_civilwar = no
+	continuous_focus_position = { x = 50 y = 1300 }
+	initial_show_position = { focus = ALB_king_of_albanians }
+
+	focus = {
+		id = ALB_king_of_albanians
+		icon = GFX_focus_generic_balkans_focus
+		x = 46
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_fier_uprising
+		icon = GFX_focus_ITA_grande_rivolta_rurale
+		x = 44
+		y = 1
+		cost = 10
+		prerequisite = { focus = ALB_king_of_albanians }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.03
+			add_war_support = 0.05
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_mehdi_cabinet
+		icon = GFX_goal_generic_political_pressure
+		x = 48
+		y = 1
+		cost = 10
+		prerequisite = { focus = ALB_king_of_albanians }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = democratic popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_opposition_awakens
+		icon = GFX_focus_generic_support_the_left_right
+		x = 15
+		y = 2
+		cost = 10
+		prerequisite = { focus = ALB_fier_uprising focus = ALB_mehdi_cabinet }
+		mutually_exclusive = { focus = ALB_crown_question focus = ALB_national_awakening }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = { ideology = democratic popularity = 0.05 }
+			add_popularity = { ideology = communism popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_crown_question
+		icon = GFX_focus_generic_court
+		x = 49
+		y = 2
+		cost = 10
+		prerequisite = { focus = ALB_fier_uprising focus = ALB_mehdi_cabinet }
+		mutually_exclusive = { focus = ALB_opposition_awakens focus = ALB_national_awakening }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_national_awakening
+		icon = GFX_focus_ARG_support_radical_nationalism
+		x = 78
+		y = 2
+		cost = 10
+		prerequisite = { focus = ALB_fier_uprising focus = ALB_mehdi_cabinet }
+		mutually_exclusive = { focus = ALB_opposition_awakens focus = ALB_crown_question }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+			add_popularity = { ideology = fascism popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_search_for_a_king
+		icon = GFX_focus_hun_elect_a_king
+		x = 54
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_crown_question }
+		mutually_exclusive = { focus = ALB_long_live_the_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = -0.03
+		}
+	}
+	focus = {
+		id = ALB_korca_circles
+		icon = GFX_goal_support_communism
+		x = 8
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_opposition_awakens }
+		mutually_exclusive = { focus = ALB_june_revolution_heirs }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_underground_cells
+			add_popularity = { ideology = communism popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = ALB_shkodra_group
+		icon = GFX_focus_generic_secret_agent_operative
+		x = 4
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_korca_circles }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_kucova_strike
+		icon = GFX_focus_generic_workers_and_farmers_rise
+		x = 8
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_korca_circles }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			add_stability = -0.03
+		}
+	}
+	focus = {
+		id = ALB_communist_youth
+		icon = GFX_focus_JAP_organize_the_student_movements
+		x = 12
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_korca_circles }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			add_manpower = 2000
+		}
+	}
+	focus = {
+		id = ALB_peoples_uprising
+		icon = GFX_focus_generic_spur_communist_revolutions
+		x = 8
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_shkodra_group }
+		prerequisite = { focus = ALB_kucova_strike }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_politics = { ruling_party = communism elections_allowed = no } add_popularity = { ideology = communism popularity = 0.3 } if = { limit = { NOT = { has_character = ALB_enver_hoxha } } recruit_character = ALB_enver_hoxha } promote_character = ALB_enver_hoxha
+			if = { limit = { has_idea = ALB_underground_cells } remove_ideas = ALB_underground_cells }
+			start_civil_war = { ideology = neutrality size = 0.4 }
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_red_arsenals
+		icon = GFX_goal_generic_small_arms
+		x = 8
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_peoples_uprising }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ALB }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_liberation_front
+		icon = GFX_focus_BUL_the_fatherland_front
+		x = 6
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_red_arsenals }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_national_liberation_front
+			add_manpower = 5000
+		}
+	}
+	focus = {
+		id = ALB_partisan_brigades
+		icon = GFX_focus_CHI_guerrilla_warfare
+		x = 10
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_red_arsenals }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_partisan_brigades
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_first_party_congress
+		icon = GFX_focus_generic_worker_administration
+		x = 8
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_liberation_front }
+		prerequisite = { focus = ALB_partisan_brigades }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_party_school
+		icon = GFX_goal_generic_political_pressure
+		x = 7
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_first_party_congress }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_party_school
+		}
+	}
+	focus = {
+		id = ALB_agitprop
+		icon = GFX_goal_generic_propaganda
+		x = 9
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_first_party_congress }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_with_moscow
+		icon = GFX_focus_fra_loyalty_stalin
+		x = 4
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_party_school }
+		prerequisite = { focus = ALB_agitprop }
+		mutually_exclusive = { focus = ALB_balkan_federation }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = SOV } SOV = { country_event = { id = ALB_diplo.support_sov0 days = 2 } } }
+			if = { limit = { country_exists = SOV } add_opinion_modifier = { target = SOV modifier = ALB_friendly } reverse_add_opinion_modifier = { target = SOV modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_soviet_credits
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 4
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_with_moscow }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_soviet_advisers
+		icon = GFX_goal_generic_soviet_construction
+		x = 2
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_soviet_credits }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ALB_soviet_doctrine_tb bonus = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = ALB_into_the_comintern
+		icon = GFX_focus_generic_join_comintern
+		x = 6
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_soviet_credits }
+		available = { SOV = { is_faction_leader = yes } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = SOV } SOV = { country_event = { id = ALB_diplo.join_sov0 days = 2 } } }
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_five_year_plan
+		icon = GFX_focus_CHI_planned_economy
+		x = 2
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_soviet_advisers }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_sigurimi
+		icon = GFX_focus_generic_secret_service_agency
+		x = 6
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_into_the_comintern }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_sigurimi
+		}
+	}
+	focus = {
+		id = ALB_collectivisation
+		icon = GFX_focus_generic_farmland
+		x = 2
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_five_year_plan }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = -0.05
+		}
+	}
+	focus = {
+		id = ALB_peoples_army
+		icon = GFX_focus_generic_communist_attack_poland
+		x = 6
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_sigurimi }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_peoples_army
+		}
+	}
+	focus = {
+		id = ALB_bunker_country
+		icon = GFX_focus_generic_mountain_fortification
+		x = 2
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_collectivisation }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = bunker level = 2 province = { all_provinces = yes limit_to_border = yes } instant_build = yes } }
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_red_kosovo
+		icon = GFX_focus_generic_attack_yugoslavia
+		x = 6
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_peoples_army }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802 add_state_claim = 970
+			if = { limit = { country_exists = YUG 802 = { is_owned_by = YUG } } create_wargoal = { type = take_state_focus target = YUG generator = { 802 } } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_lighthouse_of_socialism
+		icon = GFX_focus_ITA_il_sol_dell_avvenire
+		x = 4
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_bunker_country }
+		prerequisite = { focus = ALB_red_kosovo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_lighthouse_of_socialism
+		}
+	}
+	focus = {
+		id = ALB_balkan_federation
+		icon = GFX_focus_BUL_balkan_federation_of_socialist_republics
+		x = 12
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_party_school }
+		prerequisite = { focus = ALB_agitprop }
+		mutually_exclusive = { focus = ALB_with_moscow }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			if = { limit = { country_exists = BUL } add_opinion_modifier = { target = BUL modifier = ALB_friendly } reverse_add_opinion_modifier = { target = BUL modifier = ALB_friendly } }
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_balkan_comrades
+		icon = GFX_focus_BUL_free_balkan_states
+		x = 10
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_balkan_federation }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			if = { limit = { country_exists = GRE } add_opinion_modifier = { target = GRE modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GRE modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_mountain_partisans
+		icon = GFX_focus_generic_mountain_troops
+		x = 14
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_balkan_federation }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_mountain_partisans
+		}
+	}
+	focus = {
+		id = ALB_balkan_soviet_union
+		icon = GFX_focus_AUS_union_of_danubian_socialist_republics
+		x = 12
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_balkan_comrades }
+		prerequisite = { focus = ALB_mountain_partisans }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			create_faction = ALB_balkan_federation_faction
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_balkan_brigades
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 11
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_balkan_soviet_union }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_balkan_brigades
+		}
+	}
+	focus = {
+		id = ALB_red_printing_presses
+		icon = GFX_focus_generic_printing_press
+		x = 13
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_balkan_soviet_union }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = communism popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_electrification
+		icon = GFX_focus_generic_electrification
+		x = 10
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_balkan_brigades focus = ALB_red_printing_presses }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_tech_bonus = { name = ALB_electrification_tb bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ALB_end_of_the_beys
+		icon = GFX_focus_generic_crush_capitalism
+		x = 14
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_balkan_brigades focus = ALB_red_printing_presses }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			add_stability = 0.05
+			add_popularity = { ideology = communism popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = ALB_export_the_revolution
+		icon = GFX_focus_BUL_the_unification_of_the_balkans
+		x = 12
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_electrification }
+		prerequisite = { focus = ALB_end_of_the_beys }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG NOT = { has_government = communism } } create_wargoal = { type = puppet_wargoal_focus target = YUG } } if = { limit = { country_exists = GRE NOT = { has_government = communism } } create_wargoal = { type = puppet_wargoal_focus target = GRE } } if = { limit = { country_exists = BUL NOT = { has_government = communism } } create_wargoal = { type = puppet_wargoal_focus target = BUL } }
+			add_state_claim = 802 add_state_claim = 970
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_federation_of_balkan_republics
+		icon = GFX_focus_BUL_balkan_federation_of_socialist_republics
+		x = 12
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_export_the_revolution }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_other_country = { limit = { is_subject_of = ROOT OR = { tag = YUG tag = GRE tag = BUL } } ROOT = { annex_country = { target = PREV transfer_troops = yes } } }
+			if = { limit = { 102 = { is_controlled_by = ROOT } } 102 = { add_core_of = ROOT } } if = { limit = { 853 = { is_controlled_by = ROOT } } 853 = { add_core_of = ROOT } } if = { limit = { 103 = { is_controlled_by = ROOT } } 103 = { add_core_of = ROOT } } if = { limit = { 109 = { is_controlled_by = ROOT } } 109 = { add_core_of = ROOT } } if = { limit = { 104 = { is_controlled_by = ROOT } } 104 = { add_core_of = ROOT } } if = { limit = { 45 = { is_controlled_by = ROOT } } 45 = { add_core_of = ROOT } } if = { limit = { 107 = { is_controlled_by = ROOT } } 107 = { add_core_of = ROOT } } if = { limit = { 105 = { is_controlled_by = ROOT } } 105 = { add_core_of = ROOT } } if = { limit = { 108 = { is_controlled_by = ROOT } } 108 = { add_core_of = ROOT } } if = { limit = { 106 = { is_controlled_by = ROOT } } 106 = { add_core_of = ROOT } } if = { limit = { 970 = { is_controlled_by = ROOT } } 970 = { add_core_of = ROOT } } if = { limit = { 764 = { is_controlled_by = ROOT } } 764 = { add_core_of = ROOT } } if = { limit = { 802 = { is_controlled_by = ROOT } } 802 = { add_core_of = ROOT } } if = { limit = { 803 = { is_controlled_by = ROOT } } 803 = { add_core_of = ROOT } } if = { limit = { 804 = { is_controlled_by = ROOT } } 804 = { add_core_of = ROOT } } if = { limit = { 163 = { is_controlled_by = ROOT } } 163 = { add_core_of = ROOT } } if = { limit = { 47 = { is_controlled_by = ROOT } } 47 = { add_core_of = ROOT } } if = { limit = { 731 = { is_controlled_by = ROOT } } 731 = { add_core_of = ROOT } } if = { limit = { 184 = { is_controlled_by = ROOT } } 184 = { add_core_of = ROOT } } if = { limit = { 185 = { is_controlled_by = ROOT } } 185 = { add_core_of = ROOT } } if = { limit = { 186 = { is_controlled_by = ROOT } } 186 = { add_core_of = ROOT } } if = { limit = { 182 = { is_controlled_by = ROOT } } 182 = { add_core_of = ROOT } } if = { limit = { 187 = { is_controlled_by = ROOT } } 187 = { add_core_of = ROOT } } if = { limit = { 48 = { is_controlled_by = ROOT } } 48 = { add_core_of = ROOT } } if = { limit = { 801 = { is_controlled_by = ROOT } } 801 = { add_core_of = ROOT } } if = { limit = { 211 = { is_controlled_by = ROOT } } 211 = { add_core_of = ROOT } } if = { limit = { 212 = { is_controlled_by = ROOT } } 212 = { add_core_of = ROOT } }
+			add_ideas = ALB_balkan_federation
+			set_cosmetic_tag = ALB_BALKAN_FEDERATION
+		}
+	}
+	focus = {
+		id = ALB_june_revolution_heirs
+		icon = GFX_goal_support_democracy
+		x = 22
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_opposition_awakens }
+		mutually_exclusive = { focus = ALB_korca_circles }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = democratic popularity = 0.1 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_bishop_from_boston
+		icon = GFX_focus_generic_government_in_exile
+		x = 18
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_june_revolution_heirs }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { NOT = { has_character = ALB_fan_noli } } recruit_character = ALB_fan_noli }
+			add_popularity = { ideology = democratic popularity = 0.05 }
+			if = { limit = { country_exists = USA } add_opinion_modifier = { target = USA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = USA modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_student_societies
+		icon = GFX_focus_AUS_legitimistische_studentenverbindung
+		x = 22
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_june_revolution_heirs }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = democratic popularity = 0.05 }
+			add_tech_bonus = { name = ALB_student_engineers_tb bonus = 0.5 uses = 1 category = industry }
+		}
+	}
+	focus = {
+		id = ALB_free_press
+		icon = GFX_focus_generic_printing_press
+		x = 26
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_june_revolution_heirs }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_free_press
+		}
+	}
+	focus = {
+		id = ALB_republic_proclaimed
+		icon = GFX_focus_AFG_declare_a_republic
+		x = 22
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bishop_from_boston }
+		prerequisite = { focus = ALB_student_societies }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_politics = { ruling_party = democratic elections_allowed = yes } add_popularity = { ideology = democratic popularity = 0.3 } if = { limit = { NOT = { has_character = ALB_fan_noli } } recruit_character = ALB_fan_noli } promote_character = ALB_fan_noli if = { limit = { has_character = ALB_king_zog } retire_character = ALB_king_zog }
+			add_stability = -0.1
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_republican_budget
+		icon = GFX_goal_generic_consumer_goods
+		x = 20
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_republic_proclaimed }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_republican_budget
+		}
+	}
+	focus = {
+		id = ALB_rule_of_law
+		icon = GFX_focus_generic_court
+		x = 22
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_republic_proclaimed }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_southern_roads
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 24
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_republic_proclaimed }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_legacy_of_lushnje
+		icon = GFX_focus_AFG_revive_the_1923_constitution
+		x = 20
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_republican_budget }
+		prerequisite = { focus = ALB_rule_of_law }
+		prerequisite = { focus = ALB_southern_roads }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_legacy_of_lushnje
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_first_free_elections
+		icon = GFX_focus_generic_election
+		x = 24
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_republican_budget }
+		prerequisite = { focus = ALB_rule_of_law }
+		prerequisite = { focus = ALB_southern_roads }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = democratic popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = ALB_liberal_republic
+		icon = GFX_focus_AFG_parliamentary_democracy
+		x = 18
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_legacy_of_lushnje }
+		prerequisite = { focus = ALB_first_free_elections }
+		mutually_exclusive = { focus = ALB_social_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_liberal_republic
+		}
+	}
+	focus = {
+		id = ALB_social_republic
+		icon = GFX_focus_generic_workers
+		x = 26
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_legacy_of_lushnje }
+		prerequisite = { focus = ALB_first_free_elections }
+		mutually_exclusive = { focus = ALB_liberal_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_social_republic
+		}
+	}
+	focus = {
+		id = ALB_open_ports
+		icon = GFX_goal_generic_trade
+		x = 16
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_liberal_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = { limit = { country_exists = ENG } add_opinion_modifier = { target = ENG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ENG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_western_capital
+		icon = GFX_focus_generic_industry_investment
+		x = 20
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_liberal_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = { limit = { country_exists = FRA } add_opinion_modifier = { target = FRA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = FRA modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_land_reform
+		icon = GFX_focus_generic_land_redistribution
+		x = 24
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_social_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = -0.05
+			add_manpower = 5000
+			add_popularity = { ideology = democratic popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_free_schools
+		icon = GFX_focus_INS_expand_batavia_med_school
+		x = 28
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_social_republic }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_free_schools
+		}
+	}
+	focus = {
+		id = ALB_vatra_diaspora
+		icon = GFX_focus_generic_american_investments
+		x = 18
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_open_ports focus = ALB_western_capital }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = { limit = { country_exists = USA } add_opinion_modifier = { target = USA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = USA modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_peasant_cooperatives
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 26
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_land_reform focus = ALB_free_schools }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_peasant_cooperatives
+		}
+	}
+	focus = {
+		id = ALB_cancel_svea_debt
+		icon = GFX_focus_IRQ_decouple_from_the_pound
+		x = 22
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_vatra_diaspora focus = ALB_peasant_cooperatives }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } reverse_add_opinion_modifier = { target = ITA modifier = ALB_hostile } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_national_bank
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 22
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_cancel_svea_debt }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_western_democracies
+		icon = GFX_focus_generic_anti_fascist_diplomacy
+		x = 18
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_national_bank }
+		mutually_exclusive = { focus = ALB_balkan_concord }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = ENG } ENG = { country_event = { id = ALB_diplo.guarantee_eng0 days = 2 } } }
+			if = { limit = { country_exists = FRA } add_opinion_modifier = { target = FRA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = FRA modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_balkan_concord
+		icon = GFX_focus_generic_balkan_diplomacy
+		x = 26
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_national_bank }
+		mutually_exclusive = { focus = ALB_western_democracies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+			if = { limit = { country_exists = GRE } add_opinion_modifier = { target = GRE modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GRE modifier = ALB_friendly } }
+			if = { limit = { country_exists = TUR } add_opinion_modifier = { target = TUR modifier = ALB_friendly } reverse_add_opinion_modifier = { target = TUR modifier = ALB_friendly } }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_british_military_mission
+		icon = GFX_focus_eng_chiefs_of_staff_committee
+		x = 16
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_western_democracies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ALB_british_staff_tb bonus = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = ALB_french_arms
+		icon = GFX_focus_generic_arms_trade
+		x = 20
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_western_democracies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = FRA }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 50 producer = FRA }
+		}
+	}
+	focus = {
+		id = ALB_balkan_pact
+		icon = GFX_goal_generic_alliance
+		x = 24
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_balkan_concord }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			create_faction = ALB_balkan_pact_faction
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_adriatic_neutrality
+		icon = GFX_focus_BEL_defensive_neutrality
+		x = 28
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_balkan_concord }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_adriatic_neutrality
+		}
+	}
+	focus = {
+		id = ALB_republican_army
+		icon = GFX_focus_EST_republican_defence_league
+		x = 22
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_british_military_mission focus = ALB_french_arms focus = ALB_balkan_pact focus = ALB_adriatic_neutrality }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_republican_army
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_republic_of_all_albanians
+		icon = GFX_focus_BRA_third_republic
+		x = 22
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_republican_army }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_long_live_the_king
+		icon = GFX_focus_BEL_king_of_the_belgians
+		x = 34
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_crown_question }
+		mutually_exclusive = { focus = ALB_search_for_a_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+			add_popularity = { ideology = neutrality popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = ALB_royal_roads
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 33
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_long_live_the_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_mati_levies
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 35
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_long_live_the_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_manpower = 3000
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_royal_guard
+		icon = GFX_focus_AFG_royal_guard
+		x = 31
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_royal_roads focus = ALB_mati_levies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_royal_guard
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_zogist_order
+		icon = GFX_goal_generic_political_pressure
+		x = 34
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_royal_roads focus = ALB_mati_levies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_zogist_order
+		}
+	}
+	focus = {
+		id = ALB_percy_gendarmerie
+		icon = GFX_focus_PER_iranian_gendarmerie
+		x = 37
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_royal_roads focus = ALB_mati_levies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_percy_gendarmerie
+		}
+	}
+	focus = {
+		id = ALB_constitutional_monarchy
+		icon = GFX_focus_BRA_constitutional_monarchy
+		x = 31
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_royal_guard focus = ALB_zogist_order focus = ALB_percy_gendarmerie }
+		mutually_exclusive = { focus = ALB_royal_dictatorship }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_constitutional_monarchy
+		}
+	}
+	focus = {
+		id = ALB_royal_dictatorship
+		icon = GFX_focus_DEN_the_king_assumes_power
+		x = 37
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_royal_guard focus = ALB_zogist_order focus = ALB_percy_gendarmerie }
+		mutually_exclusive = { focus = ALB_constitutional_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_royal_dictatorship
+		}
+	}
+	focus = {
+		id = ALB_parliament_reopened
+		icon = GFX_focus_AFG_parliamentary_democracy
+		x = 30
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_constitutional_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = democratic popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_amnesty_for_exiles
+		icon = GFX_focus_AUS_pardon_political_exiles
+		x = 32
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_constitutional_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = { ideology = communism popularity = -0.05 }
+		}
+	}
+	focus = {
+		id = ALB_crush_the_opposition
+		icon = GFX_focus_JAP_okadas_military_purge_speech
+		x = 36
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_royal_dictatorship }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			add_popularity = { ideology = democratic popularity = -0.05 }
+			add_popularity = { ideology = communism popularity = -0.05 }
+		}
+	}
+	focus = {
+		id = ALB_clan_oaths
+		icon = GFX_focus_IRQ_approach_tribes_for_support
+		x = 38
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_royal_dictatorship }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_clan_oaths
+		}
+	}
+	focus = {
+		id = ALB_kings_wedding
+		icon = GFX_focus_generic_royal_wedding
+		x = 34
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_parliament_reopened focus = ALB_amnesty_for_exiles focus = ALB_crush_the_opposition focus = ALB_clan_oaths }
+		available = { date > 1937.6.1 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.1
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_crown_prince
+		icon = GFX_focus_RAJ_peacock_prince
+		x = 34
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_kings_wedding }
+		available = { date > 1938.6.1 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_heir_of_the_throne
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_royal_arsenal
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 34
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_crown_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 producer = ALB }
+		}
+	}
+	focus = {
+		id = ALB_balkan_king
+		icon = GFX_focus_generic_balkan_diplomacy
+		x = 31
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_royal_arsenal }
+		mutually_exclusive = { focus = ALB_friend_of_rome }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+			if = { limit = { country_exists = GRE } add_opinion_modifier = { target = GRE modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GRE modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_friend_of_rome
+		icon = GFX_focus_ITA_mare_nostrum
+		x = 37
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_royal_arsenal }
+		mutually_exclusive = { focus = ALB_balkan_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ITA modifier = ALB_friendly } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 500 producer = ITA }
+		}
+	}
+	focus = {
+		id = ALB_belgrade_guarantee
+		icon = GFX_goal_generic_alliance
+		x = 30
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_balkan_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG } YUG = { country_event = { id = ALB_diplo.guarantee_yug0 days = 2 } } }
+		}
+	}
+	focus = {
+		id = ALB_ankara_friendship
+		icon = GFX_focus_generic_befriend_iceland
+		x = 32
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_balkan_king }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = TUR } add_opinion_modifier = { target = TUR modifier = ALB_friendly } reverse_add_opinion_modifier = { target = TUR modifier = ALB_friendly } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_italian_officers
+		icon = GFX_focus_ITA_bersaglieri
+		x = 36
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_friend_of_rome }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ALB_italian_rifles_tb bonus = 0.5 uses = 1 category = infantry_weapons }
+		}
+	}
+	focus = {
+		id = ALB_roman_money
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 38
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_friend_of_rome }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_british_loans
+		icon = GFX_focus_generic_british_trade
+		x = 31
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_belgrade_guarantee focus = ALB_ankara_friendship }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = { limit = { country_exists = ENG } add_opinion_modifier = { target = ENG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ENG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_tirana_pact_revised
+		icon = GFX_goal_generic_forceful_treaty
+		x = 37
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_italian_officers focus = ALB_roman_money }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_mountain_kingdom
+		icon = GFX_focus_generic_mountain_fortification
+		x = 34
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_british_loans focus = ALB_tirana_pact_revised }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_mountain_kingdom
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = bunker level = 1 province = { all_provinces = yes limit_to_border = yes } instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_king_of_all_albanians
+		icon = GFX_focus_ITA_albanian_irredentism
+		x = 34
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_mountain_kingdom }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802 add_state_claim = 185
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_bayonets_of_1924
+		icon = GFX_focus_generic_attack_yugoslavia
+		x = 44
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_search_for_a_king }
+		mutually_exclusive = { focus = ALB_crown_from_cairo focus = ALB_prince_never_left }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_belgrade_connections
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 41
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bayonets_of_1924 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_albanians_of_kosovo
+		icon = GFX_focus_ITA_albanian_irredentism
+		x = 44
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bayonets_of_1924 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_regency_crisis
+		icon = GFX_focus_BUL_form_a_regency_council
+		x = 47
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bayonets_of_1924 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_kings_ambition
+		icon = GFX_focus_generic_court
+		x = 44
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_belgrade_connections focus = ALB_albanians_of_kosovo }
+		prerequisite = { focus = ALB_regency_crisis }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ALB_kosovo_volunteers
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 44
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_kings_ambition }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_manpower = 5000
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_union_of_crowns
+		icon = GFX_focus_AUS_the_danubian_federation
+		x = 41
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_kosovo_volunteers }
+		mutually_exclusive = { focus = ALB_sword_over_belgrade }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_sword_over_belgrade
+		icon = GFX_focus_ITA_cavalry_charge
+		x = 47
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_kosovo_volunteers }
+		mutually_exclusive = { focus = ALB_union_of_crowns }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_war_support = 0.1
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_croatian_question
+		icon = GFX_focus_CZE_federative_republic
+		x = 40
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_union_of_crowns }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			if = { limit = { country_exists = YUG } add_opinion_modifier = { target = YUG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = YUG modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_friends_in_skupshtina
+		icon = GFX_focus_generic_election
+		x = 42
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_union_of_crowns }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = ALB_royal_army_reform
+		icon = GFX_focus_ROM_mobilize_the_royal_guard
+		x = 46
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_sword_over_belgrade }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_royal_army_reform
+		}
+	}
+	focus = {
+		id = ALB_kosovo_uprising
+		icon = GFX_focus_ITA_peasants_rise
+		x = 48
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_sword_over_belgrade }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802 add_state_claim = 970
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_offer_to_belgrade
+		icon = GFX_goal_generic_alliance
+		x = 41
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_croatian_question focus = ALB_friends_in_skupshtina }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG } YUG = { country_event = { id = ALB_diplo.crown_yug0 days = 2 } } }
+		}
+	}
+	focus = {
+		id = ALB_war_for_the_crown
+		icon = GFX_goal_generic_major_war
+		x = 47
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_royal_army_reform focus = ALB_kosovo_uprising }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG } create_wargoal = { type = annex_everything target = YUG } }
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_king_of_yugoslavia
+		icon = GFX_focus_LIT_king_of_poland
+		x = 44
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_offer_to_belgrade focus = ALB_war_for_the_crown }
+		available = { controls_state = 45 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_cosmetic_tag = ALB_YUG_KINGDOM
+			102 = { add_core_of = ROOT } 853 = { add_core_of = ROOT } 103 = { add_core_of = ROOT } 109 = { add_core_of = ROOT } 104 = { add_core_of = ROOT } 45 = { add_core_of = ROOT } 107 = { add_core_of = ROOT } 105 = { add_core_of = ROOT } 108 = { add_core_of = ROOT } 106 = { add_core_of = ROOT } 970 = { add_core_of = ROOT } 764 = { add_core_of = ROOT } 802 = { add_core_of = ROOT } 803 = { add_core_of = ROOT } 804 = { add_core_of = ROOT }
+			add_political_power = 100
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_yugoslav_treasury
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 44
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_king_of_yugoslavia }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_capital_belgrade
+		icon = GFX_focus_ROM_the_capital_of_the_balkans
+		x = 41
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_yugoslav_treasury }
+		mutually_exclusive = { focus = ALB_capital_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_capital = { state = 45 }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_capital_tirana
+		icon = GFX_goal_generic_fortify_city
+		x = 47
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_yugoslav_treasury }
+		mutually_exclusive = { focus = ALB_capital_belgrade }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_compact_of_peoples
+		icon = GFX_goal_generic_national_unity
+		x = 40
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_capital_belgrade focus = ALB_capital_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_compact_of_peoples
+		}
+	}
+	focus = {
+		id = ALB_yugoslav_industry
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 42
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_capital_belgrade focus = ALB_capital_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_yugoslav_royal_army
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 46
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_capital_belgrade focus = ALB_capital_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_yugoslav_royal_army
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = ALB_adriatic_fleet
+		icon = GFX_goal_generic_build_navy
+		x = 48
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_capital_belgrade focus = ALB_capital_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = dockyard size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } }
+			navy_experience = 25
+		}
+	}
+	focus = {
+		id = ALB_illyrian_crown
+		icon = GFX_focus_CZE_bohemia_crown
+		x = 44
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_compact_of_peoples focus = ALB_yugoslav_industry }
+		prerequisite = { focus = ALB_yugoslav_royal_army focus = ALB_adriatic_fleet }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_illyrian_crown
+		}
+	}
+	focus = {
+		id = ALB_balkan_hegemon
+		icon = GFX_focus_ROM_the_cornerstone_of_the_balkans
+		x = 44
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_illyrian_crown }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 185 add_state_claim = 731 add_state_claim = 48
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_crown_from_cairo
+		icon = GFX_focus_ETH_the_king_of_kings
+		x = 54
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_search_for_a_king }
+		mutually_exclusive = { focus = ALB_bayonets_of_1924 focus = ALB_prince_never_left }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_house_of_muhammad_ali
+		icon = GFX_focus_IRQ_restore_regent
+		x = 51
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_crown_from_cairo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_kavala_heritage
+		icon = GFX_focus_GRE_a_long_and_proud_tradition
+		x = 54
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_crown_from_cairo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_egyptian_gold
+		icon = GFX_focus_PER_oil_baron
+		x = 57
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_crown_from_cairo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_fuad_crowned
+		icon = GFX_focus_RAJ_the_jewel_becomes_the_crown
+		x = 54
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_house_of_muhammad_ali focus = ALB_kavala_heritage }
+		prerequisite = { focus = ALB_egyptian_gold }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { NOT = { has_character = ALB_fuad_i } } recruit_character = ALB_fuad_i }
+			promote_character = ALB_fuad_i
+			if = { limit = { has_character = ALB_king_zog } retire_character = ALB_king_zog }
+			add_stability = -0.05
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_crescent_and_cross
+		icon = GFX_focus_COG_recognize_the_kimbanguist_church
+		x = 54
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_fuad_crowned }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_crescent_and_cross
+		}
+	}
+	focus = {
+		id = ALB_nile_cotton
+		icon = GFX_goal_generic_trade
+		x = 54
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_crescent_and_cross }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_mediterranean_monarchy
+		icon = GFX_focus_ITA_mare_nostrum
+		x = 51
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_nile_cotton }
+		mutually_exclusive = { focus = ALB_heirs_of_the_pasha }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = ENG } add_opinion_modifier = { target = ENG modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ENG modifier = ALB_friendly } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_heirs_of_the_pasha
+		icon = GFX_focus_PER_march_to_nile
+		x = 57
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_nile_cotton }
+		mutually_exclusive = { focus = ALB_mediterranean_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_war_support = 0.1
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_british_friendship
+		icon = GFX_focus_generic_british_trade
+		x = 50
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_mediterranean_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = ENG } ENG = { country_event = { id = ALB_diplo.guarantee_eng0 days = 2 } } }
+		}
+	}
+	focus = {
+		id = ALB_suez_trade
+		icon = GFX_goal_generic_trade
+		x = 52
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_mediterranean_monarchy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_egyptian_officers
+		icon = GFX_focus_ITA_strengthen_ascari_corps
+		x = 56
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_heirs_of_the_pasha }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ALB_egyptian_staff_tb bonus = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = ALB_nizam_army
+		icon = GFX_focus_PER_expand_imperial_guard
+		x = 58
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_heirs_of_the_pasha }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_nizam_army
+		}
+	}
+	focus = {
+		id = ALB_egypt_awaits
+		icon = GFX_focus_generic_asia_liberation
+		x = 54
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_british_friendship focus = ALB_suez_trade focus = ALB_egyptian_officers focus = ALB_nizam_army }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 452 add_state_claim = 447 add_state_claim = 446 add_state_claim = 456 add_state_claim = 457 add_state_claim = 907
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = ALB_alexandria_yards
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 53
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_egypt_awaits }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { 44 = { is_controlled_by = ROOT } } 44 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } }
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_sudanese_guard
+		icon = GFX_goal_generic_allies_build_infantry
+		x = 55
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_egypt_awaits }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 15
+			add_manpower = 2000
+		}
+	}
+	focus = {
+		id = ALB_kavala_claim
+		icon = GFX_focus_GRE_resurrecting_the_megali_idea
+		x = 51
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_alexandria_yards focus = ALB_sudanese_guard }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 184
+			if = { limit = { country_exists = GRE 184 = { is_owned_by = GRE } } create_wargoal = { type = take_state_focus target = GRE generator = { 184 } } }
+		}
+	}
+	focus = {
+		id = ALB_thessalonica
+		icon = GFX_focus_GRE_byzantine_themata
+		x = 54
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_alexandria_yards focus = ALB_sudanese_guard }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 731 add_state_claim = 185
+			if = { limit = { country_exists = GRE 731 = { is_owned_by = GRE } } create_wargoal = { type = take_state_focus target = GRE generator = { 731 } } }
+		}
+	}
+	focus = {
+		id = ALB_dream_of_constantinople
+		icon = GFX_focus_BUL_supremacy_on_the_bosporus
+		x = 57
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_alexandria_yards focus = ALB_sudanese_guard }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 797 add_state_claim = 341
+			if = { limit = { country_exists = TUR 797 = { is_owned_by = TUR } } create_wargoal = { type = take_state_focus target = TUR generator = { 797 } } }
+		}
+	}
+	focus = {
+		id = ALB_double_headed_eagle
+		icon = GFX_focus_GRE_reviving_the_double_headed_eagle
+		x = 54
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_kavala_claim focus = ALB_thessalonica focus = ALB_dream_of_constantinople }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_double_headed_eagle
+		}
+	}
+	focus = {
+		id = ALB_basileus
+		icon = GFX_focus_GRE_following_in_the_footsteps_of_giants
+		x = 54
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_double_headed_eagle }
+		available = { has_cosmetic_tag = BYZ_UNIFIED }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_basileus
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = ALB_prince_never_left
+		icon = GFX_focus_generic_befriend_wiedist_albania
+		x = 64
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_search_for_a_king }
+		mutually_exclusive = { focus = ALB_bayonets_of_1924 focus = ALB_crown_from_cairo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			add_popularity = { ideology = neutrality popularity = 0.05 }
+		}
+	}
+	focus = {
+		id = ALB_letters_from_neuwied
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 61
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_prince_never_left }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 50
+			if = { limit = { country_exists = GER } add_opinion_modifier = { target = GER modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GER modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_beys_conspiracy
+		icon = GFX_focus_ROM_the_palace_coup
+		x = 64
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_prince_never_left }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 75
+			add_stability = -0.03
+		}
+	}
+	focus = {
+		id = ALB_dutch_officers
+		icon = GFX_focus_AST_riling_veterans
+		x = 67
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_prince_never_left }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 15
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_officers_coup
+		icon = GFX_focus_rom_coup
+		x = 64
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_letters_from_neuwied }
+		prerequisite = { focus = ALB_beys_conspiracy }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_cosmetic_tag = ALB_wiedist_principality
+			if = { limit = { NOT = { has_character = ALB_wilhelm_of_wied } } recruit_character = ALB_wilhelm_of_wied }
+			promote_character = ALB_wilhelm_of_wied
+			if = { limit = { has_character = ALB_king_zog } retire_character = ALB_king_zog }
+			add_stability = -0.1
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_second_skanderbeg
+		icon = GFX_focus_HUN_the_old_habsburg_king
+		x = 64
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_officers_coup }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_second_skanderbeg
+			add_stability = 0.1
+		}
+	}
+	focus = {
+		id = ALB_german_loans
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 64
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_second_skanderbeg }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_enlightened_prince
+		icon = GFX_focus_HUN_elect_a_democratic_king
+		x = 61
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_german_loans }
+		mutually_exclusive = { focus = ALB_iron_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_enlightened_prince
+		}
+	}
+	focus = {
+		id = ALB_iron_prince
+		icon = GFX_focus_HUN_elect_a_fascist_king
+		x = 67
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_german_loans }
+		mutually_exclusive = { focus = ALB_enlightened_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_iron_prince
+		}
+	}
+	focus = {
+		id = ALB_european_court
+		icon = GFX_focus_AUS_courting_the_princess_of_industry
+		x = 60
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_enlightened_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			if = { limit = { country_exists = HUN } add_opinion_modifier = { target = HUN modifier = ALB_friendly } reverse_add_opinion_modifier = { target = HUN modifier = ALB_friendly } }
+			if = { limit = { country_exists = ROM } add_opinion_modifier = { target = ROM modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ROM modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_council_of_notables
+		icon = GFX_focus_BUL_form_a_regency_council
+		x = 62
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_enlightened_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_princes_army
+		icon = GFX_focus_ROM_mobilize_the_royal_guard
+		x = 66
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_iron_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_princes_army
+		}
+	}
+	focus = {
+		id = ALB_martial_law
+		icon = GFX_focus_JAP_the_national_police_reserve
+		x = 68
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_iron_prince }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_martial_law
+		}
+	}
+	focus = {
+		id = ALB_principality_of_1914
+		icon = GFX_focus_generic_road_investment
+		x = 64
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_european_court focus = ALB_council_of_notables focus = ALB_princes_army focus = ALB_martial_law }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_krupp_contracts
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 63
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_principality_of_1914 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_tech_bonus = { name = ALB_krupp_guns_tb bonus = 0.5 uses = 1 category = artillery }
+		}
+	}
+	focus = {
+		id = ALB_reich_railways
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 65
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_principality_of_1914 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_german_protector
+		icon = GFX_focus_GER_befriend_italy
+		x = 64
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_krupp_contracts }
+		prerequisite = { focus = ALB_reich_railways }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = GER } GER = { country_event = { id = ALB_diplo.support_ger0 days = 2 } } }
+		}
+	}
+	focus = {
+		id = ALB_german_advisers
+		icon = GFX_focus_GER_gebirgsjager
+		x = 61
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_german_protector }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 25
+			add_tech_bonus = { name = ALB_german_staff_tb bonus = 0.5 uses = 1 category = land_doctrine }
+		}
+	}
+	focus = {
+		id = ALB_german_concessions
+		icon = GFX_focus_generic_german_trade
+		x = 64
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_german_protector }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			if = { limit = { country_exists = GER } add_opinion_modifier = { target = GER modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GER modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_dynastic_marriage
+		icon = GFX_focus_generic_royal_wedding
+		x = 67
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_german_protector }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.1
+			if = { limit = { country_exists = GER } add_opinion_modifier = { target = GER modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GER modifier = ALB_friendly } }
+		}
+	}
+	focus = {
+		id = ALB_into_the_german_bloc
+		icon = GFX_focus_GER_anti_comintern_pact
+		x = 64
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_german_advisers focus = ALB_german_concessions focus = ALB_dynastic_marriage }
+		available = { GER = { is_faction_leader = yes } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = GER } GER = { country_event = { id = ALB_diplo.join_ger0 days = 2 } } }
+		}
+	}
+	focus = {
+		id = ALB_crown_of_skanderbeg
+		icon = GFX_focus_CZE_bohemia_crown
+		x = 64
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_into_the_german_bloc }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_stability = 0.05
+			add_war_support = 0.05
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = ALB_against_rome
+		icon = GFX_focus_ger_assassinate_mussolini
+		x = 64
+		y = 17
+		cost = 10
+		prerequisite = { focus = ALB_crown_of_skanderbeg }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_mountain_kingdom
+			add_state_claim = 802 add_state_claim = 185
+			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } reverse_add_opinion_modifier = { target = ITA modifier = ALB_hostile } }
+		}
+	}
+	focus = {
+		id = ALB_black_shirts_of_tirana
+		icon = GFX_goal_support_fascism
+		x = 78
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_national_awakening }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_black_shirts
+			add_popularity = { ideology = fascism popularity = 0.1 }
+		}
+	}
+	focus = {
+		id = ALB_lawyer_from_korca
+		icon = GFX_focus_ITA_dino_grandi
+		x = 74
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_black_shirts_of_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { NOT = { has_character = ALB_tefik_mborja } } recruit_character = ALB_tefik_mborja }
+			add_popularity = { ideology = fascism popularity = 0.05 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_young_beys
+		icon = GFX_focus_eng_organise_the_blackshirts
+		x = 78
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_black_shirts_of_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.05 }
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_veterans_of_vlora
+		icon = GFX_focus_CHL_mobilize_the_veteran_legionaries
+		x = 82
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_black_shirts_of_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 15
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_march_on_tirana
+		icon = GFX_focus_ARG_march_to_la_casa_rosada
+		x = 78
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_lawyer_from_korca }
+		prerequisite = { focus = ALB_young_beys }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_politics = { ruling_party = fascism elections_allowed = no } add_popularity = { ideology = fascism popularity = 0.3 } if = { limit = { NOT = { has_character = ALB_tefik_mborja } } recruit_character = ALB_tefik_mborja } promote_character = ALB_tefik_mborja if = { limit = { has_character = ALB_king_zog } retire_character = ALB_king_zog }
+			add_stability = -0.05
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_party_purse
+		icon = GFX_goal_generic_political_pressure
+		x = 76
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_march_on_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_party_purse
+		}
+	}
+	focus = {
+		id = ALB_squadristi
+		icon = GFX_focus_ITA_blackshirts
+		x = 78
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_march_on_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			army_experience = 10
+			add_war_support = 0.03
+		}
+	}
+	focus = {
+		id = ALB_party_press
+		icon = GFX_focus_generic_fascist_propaganda
+		x = 80
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_march_on_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_popularity = { ideology = fascism popularity = 0.05 }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_one_party_state
+		icon = GFX_focus_ITA_culto_del_duce
+		x = 76
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_party_purse }
+		prerequisite = { focus = ALB_squadristi }
+		prerequisite = { focus = ALB_party_press }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_one_party_state
+		}
+	}
+	focus = {
+		id = ALB_corporate_state
+		icon = GFX_focus_ICE_state_corporatism
+		x = 80
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_party_purse }
+		prerequisite = { focus = ALB_squadristi }
+		prerequisite = { focus = ALB_party_press }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_corporate_state
+		}
+	}
+	focus = {
+		id = ALB_under_roman_eagle
+		icon = GFX_focus_ITA_albanian_fascist_militia
+		x = 74
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_one_party_state focus = ALB_corporate_state }
+		mutually_exclusive = { focus = ALB_eagle_alone }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_roman_eagle
+			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_friendly } reverse_add_opinion_modifier = { target = ITA modifier = ALB_friendly } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_roman_legions
+		icon = GFX_focus_ITA_blackshirts
+		x = 72
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_under_roman_eagle }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = ITA }
+			add_equipment_to_stockpile = { type = artillery_equipment amount = 50 producer = ITA }
+			army_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_italian_engineers
+		icon = GFX_focus_INS_knil_engineers
+		x = 76
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_under_roman_eagle }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_axis_tirana
+		icon = GFX_focus_ROM_romanian_axis_membership
+		x = 74
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_roman_legions focus = ALB_italian_engineers }
+		available = { GER = { is_faction_leader = yes } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = GER } GER = { country_event = { id = ALB_diplo.join_axis0 days = 2 } } }
+			add_war_support = 0.05
+		}
+	}
+	focus = {
+		id = ALB_axis_supplies
+		icon = GFX_goal_generic_axis_build_infantry
+		x = 74
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_axis_tirana }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 producer = GER }
+			add_equipment_to_stockpile = { type = support_equipment amount = 100 producer = GER }
+		}
+	}
+	focus = {
+		id = ALB_share_of_mare_nostrum
+		icon = GFX_focus_ITA_greater_italy
+		x = 74
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_axis_supplies }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802 add_state_claim = 185 add_state_claim = 970 add_state_claim = 105
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_march_on_epirus
+		icon = GFX_focus_generic_attack_greece
+		x = 72
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_share_of_mare_nostrum }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = GRE 185 = { is_owned_by = GRE } } create_wargoal = { type = take_state_focus target = GRE generator = { 185 } } }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_partition_of_yugoslavia
+		icon = GFX_focus_generic_attack_yugoslavia
+		x = 76
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_share_of_mare_nostrum }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG } create_wargoal = { type = take_state_focus target = YUG generator = { 802 970 105 } } }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_albania_of_1941
+		icon = GFX_focus_ITA_albanian_irredentism
+		x = 74
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_march_on_epirus }
+		prerequisite = { focus = ALB_partition_of_yugoslavia }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_claimed_by = ROOT NOT = { is_core_of = ROOT } } add_core_of = ROOT }
+			add_stability = 0.05
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ALB_albanian_legion
+		icon = GFX_goal_generic_axis_build_infantry
+		x = 74
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_albania_of_1941 }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_albanian_legion
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = ALB_eagle_alone
+		icon = GFX_focus_ITA_to_live_as_a_lion
+		x = 82
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_one_party_state focus = ALB_corporate_state }
+		mutually_exclusive = { focus = ALB_under_roman_eagle }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_political_power = 100
+			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } reverse_add_opinion_modifier = { target = ITA modifier = ALB_hostile } }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_party_militia
+		icon = GFX_focus_fra_milice
+		x = 80
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_eagle_alone }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_party_militia
+		}
+	}
+	focus = {
+		id = ALB_skanderbeg_cult
+		icon = GFX_focus_GRE_a_long_and_proud_tradition
+		x = 84
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_eagle_alone }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_skanderbeg_cult
+		}
+	}
+	focus = {
+		id = ALB_iron_of_skanderbeg
+		icon = GFX_focus_ITA_ferrea_mole_ferreo_cuore
+		x = 82
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_party_militia focus = ALB_skanderbeg_cult }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_iron_of_skanderbeg
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_greater_albania
+		icon = GFX_focus_BUL_promote_bulgarian_nationalism
+		x = 82
+		y = 11
+		cost = 10
+		prerequisite = { focus = ALB_iron_of_skanderbeg }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 802 add_state_claim = 185 add_state_claim = 970 add_state_claim = 105
+			if = { limit = { country_exists = YUG 802 = { is_owned_by = YUG } } create_wargoal = { type = take_state_focus target = YUG generator = { 802 } } }
+			add_war_support = 0.1
+		}
+	}
+	focus = {
+		id = ALB_chameria_question
+		icon = GFX_focus_GRE_resurrecting_the_megali_idea
+		x = 80
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_greater_albania }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = GRE 185 = { is_owned_by = GRE } } create_wargoal = { type = take_state_focus target = GRE generator = { 185 } } }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_ulcinj_and_plav
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 82
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_greater_albania }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG 105 = { is_owned_by = YUG } } create_wargoal = { type = take_state_focus target = YUG generator = { 105 } } }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_dibra_and_tetovo
+		icon = GFX_focus_ROM_a_legionary_balkan_state
+		x = 84
+		y = 12
+		cost = 10
+		prerequisite = { focus = ALB_greater_albania }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = YUG 970 = { is_owned_by = YUG } } create_wargoal = { type = take_state_focus target = YUG generator = { 970 } } }
+			army_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_from_ulcinj_to_preveza
+		icon = GFX_focus_ITA_italian_hegemony
+		x = 82
+		y = 13
+		cost = 10
+		prerequisite = { focus = ALB_chameria_question focus = ALB_ulcinj_and_plav focus = ALB_dibra_and_tetovo }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			every_owned_state = { limit = { is_claimed_by = ROOT NOT = { is_core_of = ROOT } } add_core_of = ROOT }
+			add_stability = 0.05
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ALB_adriatic_navy
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 82
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_from_ulcinj_to_preveza }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { 44 = { is_controlled_by = ROOT } } 44 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } }
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_arbereshe_brothers
+		icon = GFX_focus_attack_italy
+		x = 80
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_adriatic_navy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 849 add_state_claim = 156 add_state_claim = 117 add_state_claim = 115
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_across_otranto
+		icon = GFX_goal_generic_occupy_states_coastal
+		x = 80
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_arbereshe_brothers }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { country_exists = ITA } create_wargoal = { type = take_state_focus target = ITA generator = { 849 156 117 115 } } }
+			add_war_support = 0.1
+			navy_experience = 15
+		}
+	}
+	focus = {
+		id = ALB_kingdom_of_two_shores
+		icon = GFX_focus_por_the_fifth_empire
+		x = 80
+		y = 17
+		cost = 10
+		prerequisite = { focus = ALB_across_otranto }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { 849 = { is_controlled_by = ROOT } } 849 = { add_core_of = ROOT } } if = { limit = { 156 = { is_controlled_by = ROOT } } 156 = { add_core_of = ROOT } } if = { limit = { 117 = { is_controlled_by = ROOT } } 117 = { add_core_of = ROOT } } if = { limit = { 115 = { is_controlled_by = ROOT } } 115 = { add_core_of = ROOT } }
+			add_stability = 0.05
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ALB_illyrian_heritage
+		icon = GFX_focus_BUL_the_unification_of_the_balkans
+		x = 84
+		y = 15
+		cost = 10
+		prerequisite = { focus = ALB_adriatic_navy }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 102 add_state_claim = 853 add_state_claim = 103 add_state_claim = 109 add_state_claim = 104 add_state_claim = 45 add_state_claim = 107 add_state_claim = 105 add_state_claim = 108 add_state_claim = 106 add_state_claim = 970 add_state_claim = 764 add_state_claim = 802 add_state_claim = 803 add_state_claim = 804 add_state_claim = 163
+			if = { limit = { country_exists = YUG } create_wargoal = { type = take_state_focus target = YUG generator = { 45 104 804 163 } } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_balkan_reconquest
+		icon = GFX_focus_BUL_the_fate_of_the_balkans
+		x = 84
+		y = 16
+		cost = 10
+		prerequisite = { focus = ALB_illyrian_heritage }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_state_claim = 47 add_state_claim = 731 add_state_claim = 184 add_state_claim = 185 add_state_claim = 186 add_state_claim = 182 add_state_claim = 187 add_state_claim = 48 add_state_claim = 801 add_state_claim = 211 add_state_claim = 212
+			if = { limit = { country_exists = GRE } create_wargoal = { type = take_state_focus target = GRE generator = { 47 731 184 } } }
+			if = { limit = { country_exists = BUL } create_wargoal = { type = take_state_focus target = BUL generator = { 48 801 } } }
+			army_experience = 25
+		}
+	}
+	focus = {
+		id = ALB_empire_of_the_eagles
+		icon = GFX_focus_BUL_the_third_bulgarian_empire
+		x = 84
+		y = 17
+		cost = 10
+		prerequisite = { focus = ALB_balkan_reconquest }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			if = { limit = { 102 = { is_controlled_by = ROOT } } 102 = { add_core_of = ROOT } } if = { limit = { 853 = { is_controlled_by = ROOT } } 853 = { add_core_of = ROOT } } if = { limit = { 103 = { is_controlled_by = ROOT } } 103 = { add_core_of = ROOT } } if = { limit = { 109 = { is_controlled_by = ROOT } } 109 = { add_core_of = ROOT } } if = { limit = { 104 = { is_controlled_by = ROOT } } 104 = { add_core_of = ROOT } } if = { limit = { 45 = { is_controlled_by = ROOT } } 45 = { add_core_of = ROOT } } if = { limit = { 107 = { is_controlled_by = ROOT } } 107 = { add_core_of = ROOT } } if = { limit = { 105 = { is_controlled_by = ROOT } } 105 = { add_core_of = ROOT } } if = { limit = { 108 = { is_controlled_by = ROOT } } 108 = { add_core_of = ROOT } } if = { limit = { 106 = { is_controlled_by = ROOT } } 106 = { add_core_of = ROOT } } if = { limit = { 970 = { is_controlled_by = ROOT } } 970 = { add_core_of = ROOT } } if = { limit = { 764 = { is_controlled_by = ROOT } } 764 = { add_core_of = ROOT } } if = { limit = { 802 = { is_controlled_by = ROOT } } 802 = { add_core_of = ROOT } } if = { limit = { 803 = { is_controlled_by = ROOT } } 803 = { add_core_of = ROOT } } if = { limit = { 804 = { is_controlled_by = ROOT } } 804 = { add_core_of = ROOT } } if = { limit = { 163 = { is_controlled_by = ROOT } } 163 = { add_core_of = ROOT } } if = { limit = { 47 = { is_controlled_by = ROOT } } 47 = { add_core_of = ROOT } } if = { limit = { 731 = { is_controlled_by = ROOT } } 731 = { add_core_of = ROOT } } if = { limit = { 184 = { is_controlled_by = ROOT } } 184 = { add_core_of = ROOT } } if = { limit = { 185 = { is_controlled_by = ROOT } } 185 = { add_core_of = ROOT } } if = { limit = { 186 = { is_controlled_by = ROOT } } 186 = { add_core_of = ROOT } } if = { limit = { 182 = { is_controlled_by = ROOT } } 182 = { add_core_of = ROOT } } if = { limit = { 187 = { is_controlled_by = ROOT } } 187 = { add_core_of = ROOT } } if = { limit = { 48 = { is_controlled_by = ROOT } } 48 = { add_core_of = ROOT } } if = { limit = { 801 = { is_controlled_by = ROOT } } 801 = { add_core_of = ROOT } } if = { limit = { 211 = { is_controlled_by = ROOT } } 211 = { add_core_of = ROOT } } if = { limit = { 212 = { is_controlled_by = ROOT } } 212 = { add_core_of = ROOT } }
+			add_stability = 0.05
+			add_political_power = 100
+		}
+	}
+	focus = {
+		id = ALB_eternal_shqiperia
+		icon = GFX_focus_ITA_greater_italy
+		x = 82
+		y = 18
+		cost = 10
+		prerequisite = { focus = ALB_kingdom_of_two_shores }
+		prerequisite = { focus = ALB_empire_of_the_eagles }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = ALB_eternal_shqiperia
+			set_cosmetic_tag = ALB_ILLYRIAN_EMPIRE
+		}
+	}
+}

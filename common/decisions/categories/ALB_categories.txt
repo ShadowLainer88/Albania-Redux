@@ -1,0 +1,5 @@
+ALB_byzantium_category = {
+	icon = GFX_decision_cat_generic_byzantine_empire
+	allowed = { original_tag = ALB }
+	visible = { has_completed_focus = ALB_double_headed_eagle }
+}
