@@ -1,0 +1,6 @@
+scripted_gui = {
+	ALB_rome_threat_ui = {
+		context_type = decision_category
+		window_name = "ALB_rome_threat_decision_ui_window"
+	}
+}

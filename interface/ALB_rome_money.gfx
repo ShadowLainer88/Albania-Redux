@@ -1,4 +1,5 @@
 spriteTypes = {
+	spriteType = { name = "GFX_decision_cat_picture_ALB_italian_threat" texturefile = "gfx/interface/decisions/ALB_italian_threat.dds" }
 	spriteType = { name = "GFX_ALB_rome_background" texturefile = "gfx/interface/cze_skoda/skoda_background_interface.dds" }
 	spriteType = { name = "GFX_ALB_rome_cog" texturefile = "gfx/interface/cze_skoda/CZE_skoda_efficiency_cog.dds" }
 	spriteType = { name = "GFX_ALB_rome_explanation" texturefile = "gfx/interface/cze_skoda/CZE_skoda_explanation_background.dds" }

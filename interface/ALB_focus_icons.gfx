@@ -1,0 +1,497 @@
+spriteTypes = {
+	spriteType = { name = "GFX_focus_ALB_adriatic_neutrality" texturefile = "gfx/interface/goals/ALB/adriatic_neutrality.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_adriatic_neutrality_shine"
+		texturefile = "gfx/interface/goals/ALB/adriatic_neutrality.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/adriatic_neutrality.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/adriatic_neutrality.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_amnesty_for_exiles" texturefile = "gfx/interface/goals/ALB/amnesty_for_exiles.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_amnesty_for_exiles_shine"
+		texturefile = "gfx/interface/goals/ALB/amnesty_for_exiles.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/amnesty_for_exiles.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/amnesty_for_exiles.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_axis_tirana" texturefile = "gfx/interface/goals/ALB/axis_tirana.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_axis_tirana_shine"
+		texturefile = "gfx/interface/goals/ALB/axis_tirana.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/axis_tirana.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/axis_tirana.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_balkan_federation" texturefile = "gfx/interface/goals/ALB/balkan_federation.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_balkan_federation_shine"
+		texturefile = "gfx/interface/goals/ALB/balkan_federation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/balkan_federation.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/balkan_federation.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_bulqize_deposits" texturefile = "gfx/interface/goals/ALB/bulqize_deposits.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_bulqize_deposits_shine"
+		texturefile = "gfx/interface/goals/ALB/bulqize_deposits.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/bulqize_deposits.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/bulqize_deposits.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_community_roads" texturefile = "gfx/interface/goals/ALB/community_roads.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_community_roads_shine"
+		texturefile = "gfx/interface/goals/ALB/community_roads.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/community_roads.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/community_roads.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_council_of_notables" texturefile = "gfx/interface/goals/ALB/council_of_notables.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_council_of_notables_shine"
+		texturefile = "gfx/interface/goals/ALB/council_of_notables.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/council_of_notables.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/council_of_notables.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_croatian_question" texturefile = "gfx/interface/goals/ALB/croatian_question.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_croatian_question_shine"
+		texturefile = "gfx/interface/goals/ALB/croatian_question.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/croatian_question.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/croatian_question.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_crown_from_cairo" texturefile = "gfx/interface/goals/ALB/crown_from_cairo.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_crown_from_cairo_shine"
+		texturefile = "gfx/interface/goals/ALB/crown_from_cairo.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/crown_from_cairo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/crown_from_cairo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_dibra_and_tetovo" texturefile = "gfx/interface/goals/ALB/dibra_and_tetovo.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_dibra_and_tetovo_shine"
+		texturefile = "gfx/interface/goals/ALB/dibra_and_tetovo.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/dibra_and_tetovo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/dibra_and_tetovo.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_empire_of_the_eagles" texturefile = "gfx/interface/goals/ALB/empire_of_the_eagles.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_empire_of_the_eagles_shine"
+		texturefile = "gfx/interface/goals/ALB/empire_of_the_eagles.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/empire_of_the_eagles.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/empire_of_the_eagles.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_enlightened_prince" texturefile = "gfx/interface/goals/ALB/enlightened_prince.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_enlightened_prince_shine"
+		texturefile = "gfx/interface/goals/ALB/enlightened_prince.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/enlightened_prince.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/enlightened_prince.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_AFG_declare_a_republic_ALB" texturefile = "gfx/interface/goals/ALB/focus_AFG_declare_a_republic_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_AFG_declare_a_republic_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_AFG_declare_a_republic_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AFG_declare_a_republic_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AFG_declare_a_republic_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_AFG_revive_the_1923_constitution_ALB" texturefile = "gfx/interface/goals/ALB/focus_AFG_revive_the_1923_constitution_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_AFG_revive_the_1923_constitution_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_AFG_revive_the_1923_constitution_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AFG_revive_the_1923_constitution_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AFG_revive_the_1923_constitution_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ARG_support_radical_nationalism_ALB" texturefile = "gfx/interface/goals/ALB/focus_ARG_support_radical_nationalism_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_ARG_support_radical_nationalism_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_ARG_support_radical_nationalism_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ARG_support_radical_nationalism_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ARG_support_radical_nationalism_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_AUS_legitimistische_studentenverbindung_ALB" texturefile = "gfx/interface/goals/ALB/focus_AUS_legitimistische_studentenverbindung_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_AUS_legitimistische_studentenverbindung_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_AUS_legitimistische_studentenverbindung_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AUS_legitimistische_studentenverbindung_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AUS_legitimistische_studentenverbindung_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_AUS_pardon_political_exiles_ALB" texturefile = "gfx/interface/goals/ALB/focus_AUS_pardon_political_exiles_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_AUS_pardon_political_exiles_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_AUS_pardon_political_exiles_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AUS_pardon_political_exiles_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_AUS_pardon_political_exiles_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BRA_autarky_ALB" texturefile = "gfx/interface/goals/ALB/focus_BRA_autarky_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BRA_autarky_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BRA_autarky_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_autarky_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_autarky_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BRA_constitutional_monarchy_ALB" texturefile = "gfx/interface/goals/ALB/focus_BRA_constitutional_monarchy_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BRA_constitutional_monarchy_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BRA_constitutional_monarchy_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_constitutional_monarchy_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_constitutional_monarchy_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BRA_nationalize_banks_ALB" texturefile = "gfx/interface/goals/ALB/focus_BRA_nationalize_banks_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BRA_nationalize_banks_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BRA_nationalize_banks_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_nationalize_banks_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_nationalize_banks_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BRA_third_republic_ALB" texturefile = "gfx/interface/goals/ALB/focus_BRA_third_republic_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BRA_third_republic_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BRA_third_republic_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_third_republic_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BRA_third_republic_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BUL_promote_bulgarian_nationalism_ALB" texturefile = "gfx/interface/goals/ALB/focus_BUL_promote_bulgarian_nationalism_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BUL_promote_bulgarian_nationalism_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BUL_promote_bulgarian_nationalism_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_promote_bulgarian_nationalism_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_promote_bulgarian_nationalism_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BUL_supremacy_on_the_bosporus_ALB" texturefile = "gfx/interface/goals/ALB/focus_BUL_supremacy_on_the_bosporus_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BUL_supremacy_on_the_bosporus_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BUL_supremacy_on_the_bosporus_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_supremacy_on_the_bosporus_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_supremacy_on_the_bosporus_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BUL_the_fate_of_the_balkans_ALB" texturefile = "gfx/interface/goals/ALB/focus_BUL_the_fate_of_the_balkans_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BUL_the_fate_of_the_balkans_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BUL_the_fate_of_the_balkans_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_the_fate_of_the_balkans_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_the_fate_of_the_balkans_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_BUL_the_fatherland_front_ALB" texturefile = "gfx/interface/goals/ALB/focus_BUL_the_fatherland_front_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_BUL_the_fatherland_front_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_BUL_the_fatherland_front_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_the_fatherland_front_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_BUL_the_fatherland_front_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_COG_recognize_the_kimbanguist_church_ALB" texturefile = "gfx/interface/goals/ALB/focus_COG_recognize_the_kimbanguist_church_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_COG_recognize_the_kimbanguist_church_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_COG_recognize_the_kimbanguist_church_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_COG_recognize_the_kimbanguist_church_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_COG_recognize_the_kimbanguist_church_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ETH_the_king_of_kings_ALB" texturefile = "gfx/interface/goals/ALB/focus_ETH_the_king_of_kings_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_ETH_the_king_of_kings_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_ETH_the_king_of_kings_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ETH_the_king_of_kings_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ETH_the_king_of_kings_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_generic_communist_attack_poland_ALB" texturefile = "gfx/interface/goals/ALB/focus_generic_communist_attack_poland_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_generic_communist_attack_poland_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_generic_communist_attack_poland_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_generic_communist_attack_poland_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_generic_communist_attack_poland_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_GER_befriend_italy_ALB" texturefile = "gfx/interface/goals/ALB/focus_GER_befriend_italy_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_GER_befriend_italy_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_GER_befriend_italy_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_GER_befriend_italy_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_GER_befriend_italy_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_IRQ_found_the_iraqi_state_railways_ALB" texturefile = "gfx/interface/goals/ALB/focus_IRQ_found_the_iraqi_state_railways_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_IRQ_found_the_iraqi_state_railways_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_IRQ_found_the_iraqi_state_railways_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_IRQ_found_the_iraqi_state_railways_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_IRQ_found_the_iraqi_state_railways_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ITA_cavalry_charge_ALB" texturefile = "gfx/interface/goals/ALB/focus_ITA_cavalry_charge_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_ITA_cavalry_charge_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_ITA_cavalry_charge_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ITA_cavalry_charge_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ITA_cavalry_charge_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ITA_strengthen_ascari_corps_ALB" texturefile = "gfx/interface/goals/ALB/focus_ITA_strengthen_ascari_corps_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_ITA_strengthen_ascari_corps_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_ITA_strengthen_ascari_corps_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ITA_strengthen_ascari_corps_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ITA_strengthen_ascari_corps_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_PER_nationalize_oil_fields_ALB" texturefile = "gfx/interface/goals/ALB/focus_PER_nationalize_oil_fields_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_PER_nationalize_oil_fields_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_PER_nationalize_oil_fields_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_PER_nationalize_oil_fields_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_PER_nationalize_oil_fields_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_por_the_fifth_empire_ALB" texturefile = "gfx/interface/goals/ALB/focus_por_the_fifth_empire_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_por_the_fifth_empire_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_por_the_fifth_empire_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_por_the_fifth_empire_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_por_the_fifth_empire_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_RAJ_the_jewel_becomes_the_crown_ALB" texturefile = "gfx/interface/goals/ALB/focus_RAJ_the_jewel_becomes_the_crown_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_RAJ_the_jewel_becomes_the_crown_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_RAJ_the_jewel_becomes_the_crown_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_RAJ_the_jewel_becomes_the_crown_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_RAJ_the_jewel_becomes_the_crown_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_rom_coup_ALB" texturefile = "gfx/interface/goals/ALB/focus_rom_coup_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_rom_coup_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_rom_coup_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_rom_coup_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_rom_coup_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ROM_increase_exports_ALB" texturefile = "gfx/interface/goals/ALB/focus_ROM_increase_exports_ALB.dds" }
+	spriteType = {
+		name = "GFX_focus_ROM_increase_exports_ALB_shine"
+		texturefile = "gfx/interface/goals/ALB/focus_ROM_increase_exports_ALB.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ROM_increase_exports_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/focus_ROM_increase_exports_ALB.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_house_of_muhammad_ali" texturefile = "gfx/interface/goals/ALB/house_of_muhammad_ali.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_house_of_muhammad_ali_shine"
+		texturefile = "gfx/interface/goals/ALB/house_of_muhammad_ali.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/house_of_muhammad_ali.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/house_of_muhammad_ali.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_iron_prince" texturefile = "gfx/interface/goals/ALB/iron_prince.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_iron_prince_shine"
+		texturefile = "gfx/interface/goals/ALB/iron_prince.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/iron_prince.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/iron_prince.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_italian_engineers" texturefile = "gfx/interface/goals/ALB/italian_engineers.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_italian_engineers_shine"
+		texturefile = "gfx/interface/goals/ALB/italian_engineers.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/italian_engineers.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/italian_engineers.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_king_of_yugoslavia" texturefile = "gfx/interface/goals/ALB/king_of_yugoslavia.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_king_of_yugoslavia_shine"
+		texturefile = "gfx/interface/goals/ALB/king_of_yugoslavia.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/king_of_yugoslavia.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/king_of_yugoslavia.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_lawyer_from_korca" texturefile = "gfx/interface/goals/ALB/lawyer_from_korca.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_lawyer_from_korca_shine"
+		texturefile = "gfx/interface/goals/ALB/lawyer_from_korca.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/lawyer_from_korca.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/lawyer_from_korca.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_livestock_exports" texturefile = "gfx/interface/goals/ALB/livestock_exports.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_livestock_exports_shine"
+		texturefile = "gfx/interface/goals/ALB/livestock_exports.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/livestock_exports.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/livestock_exports.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_martial_law" texturefile = "gfx/interface/goals/ALB/martial_law.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_martial_law_shine"
+		texturefile = "gfx/interface/goals/ALB/martial_law.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/martial_law.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/martial_law.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_nizam_army" texturefile = "gfx/interface/goals/ALB/nizam_army.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_nizam_army_shine"
+		texturefile = "gfx/interface/goals/ALB/nizam_army.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/nizam_army.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/nizam_army.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_officers_coup" texturefile = "gfx/interface/goals/ALB/officers_coup.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_officers_coup_shine"
+		texturefile = "gfx/interface/goals/ALB/officers_coup.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/officers_coup.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/officers_coup.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_one_party_state" texturefile = "gfx/interface/goals/ALB/one_party_state.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_one_party_state_shine"
+		texturefile = "gfx/interface/goals/ALB/one_party_state.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/one_party_state.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/one_party_state.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_party_militia" texturefile = "gfx/interface/goals/ALB/party_militia.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_party_militia_shine"
+		texturefile = "gfx/interface/goals/ALB/party_militia.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/party_militia.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/party_militia.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_percy_gendarmerie" texturefile = "gfx/interface/goals/ALB/percy_gendarmerie.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_percy_gendarmerie_shine"
+		texturefile = "gfx/interface/goals/ALB/percy_gendarmerie.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/percy_gendarmerie.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/percy_gendarmerie.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_regency_crisis" texturefile = "gfx/interface/goals/ALB/regency_crisis.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_regency_crisis_shine"
+		texturefile = "gfx/interface/goals/ALB/regency_crisis.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/regency_crisis.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/regency_crisis.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_rubik_copper" texturefile = "gfx/interface/goals/ALB/rubik_copper.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_rubik_copper_shine"
+		texturefile = "gfx/interface/goals/ALB/rubik_copper.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/rubik_copper.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/rubik_copper.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_second_skanderbeg" texturefile = "gfx/interface/goals/ALB/second_skanderbeg.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_second_skanderbeg_shine"
+		texturefile = "gfx/interface/goals/ALB/second_skanderbeg.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/second_skanderbeg.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/second_skanderbeg.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_skanderbeg_cult" texturefile = "gfx/interface/goals/ALB/skanderbeg_cult.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_skanderbeg_cult_shine"
+		texturefile = "gfx/interface/goals/ALB/skanderbeg_cult.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/skanderbeg_cult.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/skanderbeg_cult.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_tobacco_of_shkoder" texturefile = "gfx/interface/goals/ALB/tobacco_of_shkoder.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_tobacco_of_shkoder_shine"
+		texturefile = "gfx/interface/goals/ALB/tobacco_of_shkoder.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/tobacco_of_shkoder.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/tobacco_of_shkoder.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+	spriteType = { name = "GFX_focus_ALB_vatra_remittances" texturefile = "gfx/interface/goals/ALB/vatra_remittances.dds" }
+	spriteType = {
+		name = "GFX_focus_ALB_vatra_remittances_shine"
+		texturefile = "gfx/interface/goals/ALB/vatra_remittances.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/vatra_remittances.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = -90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		animation = { animationmaskfile = "gfx/interface/goals/ALB/vatra_remittances.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
+		legacy_lazy_load = no
+	}
+}

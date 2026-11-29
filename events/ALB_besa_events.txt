@@ -1,0 +1,28 @@
+add_namespace = ALB_besa
+
+country_event = {
+	id = ALB_besa.1
+	title = ALB_besa.1.t
+	desc = ALB_besa.1.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_besa.1.a add_stability = -0.05 army_experience = 5 }
+}
+
+country_event = {
+	id = ALB_besa.2
+	title = ALB_besa.2.t
+	desc = ALB_besa.2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_besa.2.a add_political_power = -50 add_stability = -0.03 }
+}
+
+country_event = {
+	id = ALB_besa.3
+	title = ALB_besa.3.t
+	desc = ALB_besa.3.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_besa.3.a add_stability = -0.03 add_political_power = -25 }
+}

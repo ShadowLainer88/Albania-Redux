@@ -1,0 +1,11 @@
+ALB_besa_monthly = {
+	if = { limit = { check_variable = { ALB_besa_clans > 50 } } subtract_from_variable = { ALB_besa_clans = 1 } } if = { limit = { check_variable = { ALB_besa_clans < 50 } } add_to_variable = { ALB_besa_clans = 1 } } if = { limit = { check_variable = { ALB_besa_beys > 50 } } subtract_from_variable = { ALB_besa_beys = 1 } } if = { limit = { check_variable = { ALB_besa_beys < 50 } } add_to_variable = { ALB_besa_beys = 1 } } if = { limit = { check_variable = { ALB_besa_new > 50 } } subtract_from_variable = { ALB_besa_new = 1 } } if = { limit = { check_variable = { ALB_besa_new < 50 } } add_to_variable = { ALB_besa_new = 1 } }
+	set_variable = { ALB_besa_mod_clans = ALB_besa_clans } subtract_from_variable = { ALB_besa_mod_clans = 50 } multiply_variable = { ALB_besa_mod_clans = 0.002 } set_variable = { ALB_besa_mod_beys = ALB_besa_beys } subtract_from_variable = { ALB_besa_mod_beys = 50 } multiply_variable = { ALB_besa_mod_beys = 0.002 } set_variable = { ALB_besa_mod_new = ALB_besa_new } subtract_from_variable = { ALB_besa_mod_new = 50 } multiply_variable = { ALB_besa_mod_new = 0.001 }
+	if = { limit = { check_variable = { ALB_besa_clans < 20 } } random_list = { 10 = { country_event = { id = ALB_besa.1 } } 90 = { } } } if = { limit = { check_variable = { ALB_besa_beys < 20 } } random_list = { 10 = { country_event = { id = ALB_besa.2 } } 90 = { } } } if = { limit = { check_variable = { ALB_besa_new < 20 } } random_list = { 10 = { country_event = { id = ALB_besa.3 } } 90 = { } } }
+}
+
+ALB_besa_start = {
+	set_variable = { ALB_besa_clans = 60 } set_variable = { ALB_besa_beys = 70 } set_variable = { ALB_besa_new = 30 }
+	set_variable = { ALB_besa_mod_clans = ALB_besa_clans } subtract_from_variable = { ALB_besa_mod_clans = 50 } multiply_variable = { ALB_besa_mod_clans = 0.002 } set_variable = { ALB_besa_mod_beys = ALB_besa_beys } subtract_from_variable = { ALB_besa_mod_beys = 50 } multiply_variable = { ALB_besa_mod_beys = 0.002 } set_variable = { ALB_besa_mod_new = ALB_besa_new } subtract_from_variable = { ALB_besa_mod_new = 50 } multiply_variable = { ALB_besa_mod_new = 0.001 }
+	add_dynamic_modifier = { modifier = ALB_besa_dm }
+}

@@ -33,3 +33,11 @@ ALB_rome_influence_dm = {
 	stability_factor = ALB_infl_stab
 	political_power_factor = ALB_infl_pp
 }
+
+ALB_besa_dm = {
+	icon = GFX_idea_generic_political_support
+	enable = { always = yes }
+	army_defence_factor = ALB_besa_mod_clans
+	stability_factor = ALB_besa_mod_beys
+	research_speed_factor = ALB_besa_mod_new
+}

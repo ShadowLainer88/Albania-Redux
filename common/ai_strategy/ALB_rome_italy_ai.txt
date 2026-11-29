@@ -1,0 +1,15 @@
+ALB_rome_italy_hungry = {
+	allowed = { original_tag = ITA }
+	enable = { country_exists = ALB ALB = { check_variable = { ALB_rome_debt > 49 } } }
+	abort = { OR = { NOT = { country_exists = ALB } ALB = { check_variable = { ALB_rome_debt < 40 } } } }
+	ai_strategy = { type = conquer id = "ALB" value = 100 }
+	ai_strategy = { type = antagonize id = "ALB" value = 50 }
+}
+
+ALB_rome_italy_content = {
+	allowed = { original_tag = ITA }
+	enable = { country_exists = ALB ALB = { check_variable = { ALB_rome_debt < 25 } } }
+	abort = { OR = { NOT = { country_exists = ALB } ALB = { check_variable = { ALB_rome_debt > 34 } } } }
+	ai_strategy = { type = befriend id = "ALB" value = 50 }
+	ai_strategy = { type = conquer id = "ALB" value = -50 }
+}

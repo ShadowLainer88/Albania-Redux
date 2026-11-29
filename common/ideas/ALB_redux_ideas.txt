@@ -320,6 +320,31 @@ ideas = {
 			allowed = { original_tag = ALB }
 			modifier = { industrial_capacity_factory = 0.05 production_factory_max_efficiency_factor = 0.05 }
 		}
+		ALB_village_fortress = {
+			picture = generic_morale_bonus
+			allowed = { original_tag = ALB }
+			modifier = { army_defence_factor = 0.1 max_dig_in = 2 army_org_factor = 0.03 }
+		}
+		ALB_modern_army = {
+			picture = generic_army_war_college
+			allowed = { original_tag = ALB }
+			modifier = { army_org_factor = 0.05 army_attack_factor = 0.05 training_time_army_factor = -0.05 }
+		}
+		ALB_mountain_eagles = {
+			picture = generic_morale_bonus
+			allowed = { original_tag = ALB }
+			modifier = { army_defence_factor = 0.05 army_morale_factor = 0.05 war_support_factor = 0.05 }
+		}
+		ALB_adriatic_partnership = {
+			picture = generic_economic_increase
+			allowed = { original_tag = ALB }
+			modifier = { production_speed_buildings_factor = 0.1 political_power_gain = -0.05 }
+		}
+		ALB_sovereign_albania = {
+			picture = generic_pp_unity_bonus
+			allowed = { original_tag = ALB }
+			modifier = { stability_factor = 0.05 political_power_gain = 0.1 }
+		}
 		ALB_rome_prio_0 = {
 			picture = generic_mild_economic_recovery
 			allowed = { original_tag = ALB }

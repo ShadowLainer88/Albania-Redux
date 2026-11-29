@@ -1,0 +1,30 @@
+ALB_besa_category = {
+	ALB_besa_gifts_to_bajraktars = {
+		icon = generic_army_support
+		cost = 50
+		days_re_enable = 120
+		complete_effect = { custom_effect_tooltip = ALB_besa_clans_p10_tt hidden_effect = { add_to_variable = { ALB_besa_clans = 10 } clamp_variable = { var = ALB_besa_clans min = 0 max = 100 } } }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_besa_land_for_beys = {
+		icon = generic_welfare
+		cost = 50
+		days_re_enable = 120
+		complete_effect = { custom_effect_tooltip = ALB_besa_beys_p10_tt hidden_effect = { add_to_variable = { ALB_besa_beys = 10 } clamp_variable = { var = ALB_besa_beys min = 0 max = 100 } } custom_effect_tooltip = ALB_besa_new_m5_tt hidden_effect = { add_to_variable = { ALB_besa_new = -5 } clamp_variable = { var = ALB_besa_new min = 0 max = 100 } } }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_besa_schools_and_papers = {
+		icon = generic_research
+		cost = 50
+		days_re_enable = 120
+		complete_effect = { custom_effect_tooltip = ALB_besa_beys_m5_tt hidden_effect = { add_to_variable = { ALB_besa_beys = -5 } clamp_variable = { var = ALB_besa_beys min = 0 max = 100 } } custom_effect_tooltip = ALB_besa_new_p10_tt hidden_effect = { add_to_variable = { ALB_besa_new = 10 } clamp_variable = { var = ALB_besa_new min = 0 max = 100 } } }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_besa_oath = {
+		icon = generic_political_rally
+		cost = 100
+		days_re_enable = 365
+		complete_effect = { custom_effect_tooltip = ALB_besa_clans_p5_tt hidden_effect = { add_to_variable = { ALB_besa_clans = 5 } clamp_variable = { var = ALB_besa_clans min = 0 max = 100 } } custom_effect_tooltip = ALB_besa_beys_p5_tt hidden_effect = { add_to_variable = { ALB_besa_beys = 5 } clamp_variable = { var = ALB_besa_beys min = 0 max = 100 } } custom_effect_tooltip = ALB_besa_new_p5_tt hidden_effect = { add_to_variable = { ALB_besa_new = 5 } clamp_variable = { var = ALB_besa_new min = 0 max = 100 } } add_stability = 0.03 }
+		ai_will_do = { factor = 1 }
+	}
+}

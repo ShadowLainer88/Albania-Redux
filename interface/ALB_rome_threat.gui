@@ -1,0 +1,9 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ALB_rome_threat_decision_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 100% height = 50 }
+		instantTextBoxType = { name = "ALB_rome_risk_text" position = { x = 110 y = 20 } font = "hoi_18mbs" context_aware_text = "ALB_rome_threat_risk_text" format = center maxHeight = 24 maxWidth = 300 }
+		instantTextBoxType = { name = "ALB_rome_risk_tooltip_fake" position = { x = 100 y = 20 } maxWidth = 310 maxHeight = 30 pdx_tooltip = "ALB_ROME_THREAT_TOOLTIP" }
+	}
+}

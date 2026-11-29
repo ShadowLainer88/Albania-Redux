@@ -1,5 +1,8 @@
 on_actions = {
 	on_monthly_ALB = {
-		effect = { ALB_rome_monthly = yes }
+		effect = { ALB_rome_monthly = yes ALB_besa_monthly = yes }
+	}
+	on_startup = {
+		effect = { if = { limit = { country_exists = ALB } ALB = { ALB_besa_start = yes } } }
 	}
 }
