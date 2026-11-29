@@ -279,3 +279,73 @@ country_event = {
 	is_triggered_only = yes
 	option = { name = ALB_diplo.bad add_political_power = 25 }
 }
+
+country_event = {
+	id = ALB_diplo.egypt_release0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.egypt_release0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 50 }
+		release = EGY FROM = { puppet = EGY }
+		FROM = { country_event = { id = ALB_diplo.egypt_release1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 50 }
+		FROM = { country_event = { id = ALB_diplo.egypt_release2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.egypt_release1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.egypt_release1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_political_power = 50 add_stability = 0.03 }
+}
+country_event = {
+	id = ALB_diplo.egypt_release2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.egypt_release2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad create_wargoal = { type = take_state_focus target = ENG generator = { 446 447 452 456 457 907 } } add_war_support = 0.05 }
+}
+
+country_event = {
+	id = ALB_diplo.reich_crown0
+	title = ALB_diplo.t0
+	desc = ALB_diplo.reich_crown0.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = ALB_diplo.accept
+		ai_chance = { base = 40 }
+		FROM = { puppet = ROOT }
+		FROM = { country_event = { id = ALB_diplo.reich_crown1 days = 1 } }
+	}
+	option = {
+		name = ALB_diplo.refuse
+		ai_chance = { base = 60 }
+		FROM = { country_event = { id = ALB_diplo.reich_crown2 days = 1 } }
+	}
+}
+country_event = {
+	id = ALB_diplo.reich_crown1
+	title = ALB_diplo.t1
+	desc = ALB_diplo.reich_crown1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = { name = ALB_diplo.ok add_political_power = 100 add_stability = 0.05 }
+}
+country_event = {
+	id = ALB_diplo.reich_crown2
+	title = ALB_diplo.t2
+	desc = ALB_diplo.reich_crown2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = { name = ALB_diplo.bad create_wargoal = { type = puppet_wargoal_focus target = GER } add_war_support = 0.1 }
+}

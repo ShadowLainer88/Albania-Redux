@@ -2010,6 +2010,52 @@ focus_tree = {
 		}
 	}
 	focus = {
+		id = ALB_kingdom_of_two_crowns
+		icon = GFX_focus_ETH_the_king_of_kings_ALB
+		x = 51
+		y = 14
+		cost = 10
+		prerequisite = { focus = ALB_egypt_awaits }
+		available = { has_war = no }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { country_exists = EGY NOT = { EGY = { is_subject = yes } } } puppet = EGY } else_if = { limit = { NOT = { country_exists = EGY } } ENG = { country_event = { id = ALB_diplo.egypt_release0 days = 2 } } }
+			custom_effect_tooltip = ALB_two_crowns_tt
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_joint_administration
+		icon = GFX_focus_IRQ_restore_regent
+		x = 51
+		y = 15
+		cost = 7
+		prerequisite = { focus = ALB_kingdom_of_two_crowns }
+		available = { EGY = { is_subject_of = ROOT } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			every_state = { limit = { is_core_of = EGY } add_core_of = ROOT }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_kingdom_of_nile_and_adriatic
+		icon = GFX_focus_ETH_the_heir_of_solomon
+		x = 51
+		y = 16
+		cost = 12
+		prerequisite = { focus = ALB_joint_administration }
+		available = { EGY = { is_subject_of = ROOT } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			annex_country = { target = EGY transfer_troops = yes }
+			add_political_power = 100
+		}
+	}
+	focus = {
 		id = ALB_prince_never_left
 		icon = GFX_focus_generic_befriend_wiedist_albania
 		x = 64
@@ -2339,6 +2385,64 @@ focus_tree = {
 			add_ideas = ALB_mountain_kingdom
 			add_state_claim = 802 add_state_claim = 185
 			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } reverse_add_opinion_modifier = { target = ITA modifier = ALB_hostile } }
+		}
+	}
+	focus = {
+		id = ALB_heir_of_neuwied
+		icon = GFX_focus_HUN_the_old_habsburg_king
+		x = 67
+		y = 15
+		cost = 7
+		prerequisite = { focus = ALB_dynastic_marriage }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			if = { limit = { country_exists = GER } add_opinion_modifier = { target = GER modifier = ALB_friendly } reverse_add_opinion_modifier = { target = GER modifier = ALB_friendly } }
+			custom_effect_tooltip = ALB_st_pp_p50_tt hidden_effect = { add_to_variable = { ALB_st_pp = 0.05 } }
+		}
+	}
+	focus = {
+		id = ALB_crown_of_the_reich
+		icon = GFX_focus_AUS_proclaim_austrian_empire
+		x = 67
+		y = 16
+		cost = 7
+		prerequisite = { focus = ALB_heir_of_neuwied }
+		available = { country_exists = GER NOT = { GER = { is_subject = yes } } OR = { GER = { has_government = neutrality } GER = { has_capitulated = yes } GER = { has_civil_war = yes } GER = { has_stability < 0.3 } } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			GER = { country_event = { id = ALB_diplo.reich_crown0 days = 2 } }
+		}
+	}
+	focus = {
+		id = ALB_one_crown_two_realms
+		icon = GFX_focus_AUS_heritage_of_an_empire
+		x = 67
+		y = 17
+		cost = 7
+		prerequisite = { focus = ALB_crown_of_the_reich }
+		available = { GER = { is_subject_of = ROOT } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			every_state = { limit = { is_core_of = GER } add_core_of = ROOT }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_empire_of_the_wieds
+		icon = GFX_focus_HABSBURG_an_empire_not_just_in_name
+		x = 67
+		y = 18
+		cost = 12
+		prerequisite = { focus = ALB_one_crown_two_realms }
+		available = { GER = { is_subject_of = ROOT } }
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		ai_will_do = { factor = 1 }
+		completion_reward = {
+			annex_country = { target = GER transfer_troops = yes }
+			add_political_power = 100
 		}
 	}
 	focus = {
