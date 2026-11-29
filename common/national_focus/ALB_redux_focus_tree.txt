@@ -1181,7 +1181,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_kings_wedding
-		icon = GFX_focus_generic_royal_wedding
+		icon = GFX_focus_ALB_kings_wedding
 		x = 34
 		y = 8
 		cost = 7
@@ -1196,7 +1196,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_crown_prince
-		icon = GFX_focus_RAJ_peacock_prince
+		icon = GFX_focus_ALB_crown_prince
 		x = 34
 		y = 9
 		cost = 7
@@ -1354,7 +1354,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_king_of_all_albanians
-		icon = GFX_focus_ITA_albanian_irredentism
+		icon = GFX_focus_ALB_king_of_all_albanians
 		x = 34
 		y = 15
 		cost = 12
@@ -1397,7 +1397,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_albanians_of_kosovo
-		icon = GFX_focus_ITA_albanian_irredentism
+		icon = GFX_focus_ALB_albanians_of_kosovo
 		x = 44
 		y = 5
 		cost = 7
@@ -2285,7 +2285,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_dynastic_marriage
-		icon = GFX_focus_generic_royal_wedding
+		icon = GFX_focus_ALB_dynastic_marriage
 		x = 67
 		y = 14
 		cost = 7
@@ -4281,7 +4281,7 @@ focus_tree = {
 	}
 	focus = {
 		id = ALB_balkan_entente_bid
-		icon = GFX_focus_generic_influence_middle_east
+		icon = GFX_focus_ALB_balkan_entente_bid
 		x = 154
 		y = 4
 		cost = 7
