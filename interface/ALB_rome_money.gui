@@ -1,0 +1,41 @@
+guiTypes = {
+	containerWindowType = {
+		name = "ALB_rome_money_window"
+		orientation = lower_left
+		position = { x = 0 y = 0 }
+		size = { width = 504 height = 468 }
+		clipping = no
+
+		background = { name = "background" quadTextureSprite = "GFX_ALB_rome_background" alwaystransparent = yes }
+
+		instantTextBoxType = { name = "ALB_rome_title" position = { x = 24 y = 34 } font = "hoi_36header" text = "ALB_rome_title" format = center maxWidth = 456 }
+
+		instantTextBoxType = { name = "ALB_rome_risk" position = { x = 34 y = 72 } font = "hoi_16mbs" context_aware_text = "ALB_rome_risk_text" format = left maxWidth = 190 maxHeight = 60 }
+
+		instantTextBoxType = { name = "ALB_rome_debt_header" position = { x = 369 y = 64 } font = "hoi_16mbs" text = "ALB_rome_debt_header" format = center maxHeight = 45 }
+		iconType = { name = "ALB_rome_cog" spriteType = "GFX_ALB_rome_cog" position = { x = 444 y = 94 } }
+		instantTextBoxType = { name = "ALB_rome_debt_value" position = { x = 444 y = 107 } font = "hoi_16mbs" context_aware_text = "ALB_rome_debt_value" format = center maxWidth = 50 pdx_tooltip = "ALB_rome_debt_tt" }
+
+		iconType = { name = "ALB_rome_emblem" spriteType = "GFX_ALB_rome_emblem" position = { x = 219 y = 180 } }
+
+		instantTextBoxType = { name = "ALB_repay_header" position = { x = 40 y = 300 } font = "hoi_16mbs" text = "ALB_repay_header" format = center maxWidth = 424 }
+
+		buttonType = { name = "ALB_rome_prio_0_button" quadTextureSprite = "GFX_ALB_rome_prio_0" position = { x = 232 y = 74 } buttonText = "" pdx_tooltip = "ALB_rome_prio_0_tt" }
+		iconType = { name = "ALB_rome_prio_0_selected" spriteType = "GFX_ALB_rome_prio_0_selected" position = { x = 232 y = 74 } pdx_tooltip = "ALB_rome_prio_0_sel_tt" }
+		buttonType = { name = "ALB_rome_prio_1_button" quadTextureSprite = "GFX_ALB_rome_prio_1" position = { x = 120 y = 183 } buttonText = "" pdx_tooltip = "ALB_rome_prio_1_tt" }
+		iconType = { name = "ALB_rome_prio_1_selected" spriteType = "GFX_ALB_rome_prio_1_selected" position = { x = 120 y = 183 } pdx_tooltip = "ALB_rome_prio_1_sel_tt" }
+		buttonType = { name = "ALB_rome_prio_2_button" quadTextureSprite = "GFX_ALB_rome_prio_2" position = { x = 344 y = 183 } buttonText = "" pdx_tooltip = "ALB_rome_prio_2_tt" }
+		iconType = { name = "ALB_rome_prio_2_selected" spriteType = "GFX_ALB_rome_prio_2_selected" position = { x = 344 y = 183 } pdx_tooltip = "ALB_rome_prio_2_sel_tt" }
+		buttonType = { name = "ALB_repay_0_button" quadTextureSprite = "GFX_ALB_repay_0" position = { x = 52 y = 330 } buttonText = "" pdx_tooltip = "ALB_repay_0_tt" }
+		iconType = { name = "ALB_repay_0_selected" spriteType = "GFX_ALB_repay_0_selected" position = { x = 52 y = 330 } pdx_tooltip = "ALB_repay_0_tt" }
+		buttonType = { name = "ALB_repay_1_button" quadTextureSprite = "GFX_ALB_repay_1" position = { x = 158 y = 330 } buttonText = "" pdx_tooltip = "ALB_repay_1_tt" }
+		iconType = { name = "ALB_repay_1_selected" spriteType = "GFX_ALB_repay_1_selected" position = { x = 158 y = 330 } pdx_tooltip = "ALB_repay_1_tt" }
+		buttonType = { name = "ALB_repay_2_button" quadTextureSprite = "GFX_ALB_repay_2" position = { x = 264 y = 330 } buttonText = "" pdx_tooltip = "ALB_repay_2_tt" }
+		iconType = { name = "ALB_repay_2_selected" spriteType = "GFX_ALB_repay_2_selected" position = { x = 264 y = 330 } pdx_tooltip = "ALB_repay_2_tt" }
+		buttonType = { name = "ALB_repay_3_button" quadTextureSprite = "GFX_ALB_repay_3" position = { x = 370 y = 330 } buttonText = "" pdx_tooltip = "ALB_repay_3_tt" }
+		iconType = { name = "ALB_repay_3_selected" spriteType = "GFX_ALB_repay_3_selected" position = { x = 370 y = 330 } pdx_tooltip = "ALB_repay_3_tt" }
+
+		iconType = { name = "ALB_rome_explanation_bg" spriteType = "GFX_ALB_rome_explanation" position = { x = 33 y = 401 } }
+		instantTextBoxType = { name = "ALB_rome_explanation" position = { x = 37 y = 404 } font = "hoi_16mbs" text = "ALB_rome_explanation" format = left maxWidth = 480 maxHeight = 50 }
+	}
+}

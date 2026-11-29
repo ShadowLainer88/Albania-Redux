@@ -1,0 +1,14 @@
+defined_text = {
+	name = ALB_GetRomeRisk
+	text = { trigger = { check_variable = { ALB_rome_debt > 74 } } localization_key = ALB_risk_very_high }
+	text = { trigger = { check_variable = { ALB_rome_debt > 49 } } localization_key = ALB_risk_high }
+	text = { trigger = { check_variable = { ALB_rome_debt > 24 } } localization_key = ALB_risk_medium }
+	text = { trigger = { check_variable = { ALB_rome_debt > -1 } } localization_key = ALB_risk_low }
+}
+
+defined_text = {
+	name = ALB_GetRomePrio
+	text = { trigger = { check_variable = { ALB_rome_prio = 0 } } localization_key = ALB_rome_prio_0 }
+	text = { trigger = { check_variable = { ALB_rome_prio = 1 } } localization_key = ALB_rome_prio_1 }
+	text = { trigger = { check_variable = { ALB_rome_prio = 2 } } localization_key = ALB_rome_prio_2 }
+}

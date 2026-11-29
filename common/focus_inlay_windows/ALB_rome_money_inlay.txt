@@ -1,0 +1,51 @@
+ALB_rome_money_inlay = {
+	window_name = ALB_rome_money_window
+	internal = yes
+	visible = { has_global_flag = ALB_rome_money_gui }
+	scripted_images = {
+		ALB_rome_prio_0_button = { GFX_ALB_rome_prio_0 = { NOT = { check_variable = { ALB_rome_prio = 0 } } } }
+		ALB_rome_prio_0_selected = { GFX_ALB_rome_prio_0_selected = { check_variable = { ALB_rome_prio = 0 } } }
+		ALB_rome_prio_1_button = { GFX_ALB_rome_prio_1 = { NOT = { check_variable = { ALB_rome_prio = 1 } } } }
+		ALB_rome_prio_1_selected = { GFX_ALB_rome_prio_1_selected = { check_variable = { ALB_rome_prio = 1 } } }
+		ALB_rome_prio_2_button = { GFX_ALB_rome_prio_2 = { NOT = { check_variable = { ALB_rome_prio = 2 } } } }
+		ALB_rome_prio_2_selected = { GFX_ALB_rome_prio_2_selected = { check_variable = { ALB_rome_prio = 2 } } }
+		ALB_repay_0_button = { GFX_ALB_repay_0 = { NOT = { check_variable = { ALB_rome_repay = 0 } } } }
+		ALB_repay_0_selected = { GFX_ALB_repay_0_selected = { check_variable = { ALB_rome_repay = 0 } } }
+		ALB_repay_1_button = { GFX_ALB_repay_1 = { NOT = { check_variable = { ALB_rome_repay = 1 } } } }
+		ALB_repay_1_selected = { GFX_ALB_repay_1_selected = { check_variable = { ALB_rome_repay = 1 } } }
+		ALB_repay_2_button = { GFX_ALB_repay_2 = { NOT = { check_variable = { ALB_rome_repay = 2 } } } }
+		ALB_repay_2_selected = { GFX_ALB_repay_2_selected = { check_variable = { ALB_rome_repay = 2 } } }
+		ALB_repay_3_button = { GFX_ALB_repay_3 = { NOT = { check_variable = { ALB_rome_repay = 3 } } } }
+		ALB_repay_3_selected = { GFX_ALB_repay_3_selected = { check_variable = { ALB_rome_repay = 3 } } }
+	}
+	scripted_buttons = {
+		ALB_rome_prio_0_button = {
+			available = { NOT = { has_country_flag = ALB_rome_prio_cooldown } has_political_power > 24 }
+			click_effect = {
+				add_political_power = -25
+				set_country_flag = { flag = ALB_rome_prio_cooldown days = 60 value = 1 }
+				ALB_set_rome_prio_0 = yes
+			}
+		}
+		ALB_rome_prio_1_button = {
+			available = { NOT = { has_country_flag = ALB_rome_prio_cooldown } has_political_power > 24 }
+			click_effect = {
+				add_political_power = -25
+				set_country_flag = { flag = ALB_rome_prio_cooldown days = 60 value = 1 }
+				ALB_set_rome_prio_1 = yes
+			}
+		}
+		ALB_rome_prio_2_button = {
+			available = { NOT = { has_country_flag = ALB_rome_prio_cooldown } has_political_power > 24 }
+			click_effect = {
+				add_political_power = -25
+				set_country_flag = { flag = ALB_rome_prio_cooldown days = 60 value = 1 }
+				ALB_set_rome_prio_2 = yes
+			}
+		}
+		ALB_repay_0_button = { click_effect = { ALB_set_repay_0 = yes } }
+		ALB_repay_1_button = { click_effect = { ALB_set_repay_1 = yes } }
+		ALB_repay_2_button = { click_effect = { ALB_set_repay_2 = yes } }
+		ALB_repay_3_button = { click_effect = { ALB_set_repay_3 = yes } }
+	}
+}

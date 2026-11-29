@@ -1,0 +1,5 @@
+on_actions = {
+	on_monthly_ALB = {
+		effect = { ALB_rome_monthly = yes }
+	}
+}

@@ -1,0 +1,42 @@
+add_namespace = ALB_rome
+
+# Italy's ultimatum: the debt has grown too large
+country_event = {
+	id = ALB_rome.1
+	title = ALB_rome.1.t
+	desc = ALB_rome.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	immediate = { set_country_flag = { flag = ALB_rome_ultimatum_cooldown days = 365 value = 1 } }
+	option = {
+		name = ALB_rome.1.a
+		ai_chance = { base = 30 }
+		ITA = { puppet = ROOT }
+		set_variable = { ALB_rome_debt = 40 }
+	}
+	option = {
+		name = ALB_rome.1.b
+		ai_chance = { base = 70 }
+		add_war_support = 0.1
+		ITA = { country_event = { id = ALB_rome.2 days = 3 } }
+	}
+}
+
+# Italy decides whether to march
+country_event = {
+	id = ALB_rome.2
+	title = ALB_rome.2.t
+	desc = ALB_rome.2.d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+	option = {
+		name = ALB_rome.2.a
+		ai_chance = { base = 70 }
+		declare_war_on = { target = FROM type = annex_everything }
+	}
+	option = {
+		name = ALB_rome.2.b
+		ai_chance = { base = 30 }
+		FROM = { add_political_power = 50 }
+	}
+}

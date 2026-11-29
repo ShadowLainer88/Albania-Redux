@@ -1,0 +1,20 @@
+spriteTypes = {
+	spriteType = { name = "GFX_ALB_rome_background" texturefile = "gfx/interface/cze_skoda/skoda_background_interface.dds" }
+	spriteType = { name = "GFX_ALB_rome_cog" texturefile = "gfx/interface/cze_skoda/CZE_skoda_efficiency_cog.dds" }
+	spriteType = { name = "GFX_ALB_rome_explanation" texturefile = "gfx/interface/cze_skoda/CZE_skoda_explanation_background.dds" }
+	spriteType = { name = "GFX_ALB_rome_emblem" texturefile = "gfx/interface/alb_rome/ALB_rome_emblem.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_0" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_0.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_0_selected" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_0_selected.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_1" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_1.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_1_selected" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_1_selected.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_2" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_2.dds" }
+	spriteType = { name = "GFX_ALB_rome_prio_2_selected" texturefile = "gfx/interface/alb_rome/ALB_rome_prio_2_selected.dds" }
+	spriteType = { name = "GFX_ALB_repay_0" texturefile = "gfx/interface/alb_rome/ALB_repay_0.dds" }
+	spriteType = { name = "GFX_ALB_repay_0_selected" texturefile = "gfx/interface/alb_rome/ALB_repay_0_selected.dds" }
+	spriteType = { name = "GFX_ALB_repay_1" texturefile = "gfx/interface/alb_rome/ALB_repay_1.dds" }
+	spriteType = { name = "GFX_ALB_repay_1_selected" texturefile = "gfx/interface/alb_rome/ALB_repay_1_selected.dds" }
+	spriteType = { name = "GFX_ALB_repay_2" texturefile = "gfx/interface/alb_rome/ALB_repay_2.dds" }
+	spriteType = { name = "GFX_ALB_repay_2_selected" texturefile = "gfx/interface/alb_rome/ALB_repay_2_selected.dds" }
+	spriteType = { name = "GFX_ALB_repay_3" texturefile = "gfx/interface/alb_rome/ALB_repay_3.dds" }
+	spriteType = { name = "GFX_ALB_repay_3_selected" texturefile = "gfx/interface/alb_rome/ALB_repay_3_selected.dds" }
+}

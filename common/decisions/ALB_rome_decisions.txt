@@ -1,0 +1,34 @@
+ALB_rome_threat_category = {
+	ALB_league_appeal = {
+		icon = generic_civil_support
+		cost = 50
+		fire_only_once = yes
+		visible = { check_variable = { ALB_rome_debt > 24 } }
+		complete_effect = { custom_effect_tooltip = ALB_debt_minus_10_tt hidden_effect = { add_to_variable = { ALB_rome_debt = -10 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } } if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } } }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_mobilise_reserves = {
+		icon = generic_prepare_civil_war
+		cost = 50
+		fire_only_once = yes
+		visible = { check_variable = { ALB_rome_debt > 24 } }
+		complete_effect = { add_manpower = 5000 add_war_support = 0.05 }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_border_forts = {
+		icon = generic_fortification
+		cost = 50
+		fire_only_once = yes
+		visible = { check_variable = { ALB_rome_debt > 24 } }
+		complete_effect = { every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = bunker level = 1 province = { all_provinces = yes limit_to_border = yes } instant_build = yes } } }
+		ai_will_do = { factor = 1 }
+	}
+	ALB_ask_belgrade = {
+		icon = generic_political_discourse
+		cost = 25
+		fire_only_once = yes
+		visible = { check_variable = { ALB_rome_debt > 24 } }
+		complete_effect = { if = { limit = { country_exists = YUG } YUG = { country_event = { id = ALB_diplo.guarantee_yug0 days = 2 } } } }
+		ai_will_do = { factor = 1 }
+	}
+}

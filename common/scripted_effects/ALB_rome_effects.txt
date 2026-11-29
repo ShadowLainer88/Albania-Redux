@@ -1,0 +1,71 @@
+ALB_set_rome_prio_0 = {
+	set_variable = { ALB_rome_prio = 0 }
+	if = { limit = { has_idea = ALB_rome_prio_1 } remove_ideas = ALB_rome_prio_1 } if = { limit = { has_idea = ALB_rome_prio_2 } remove_ideas = ALB_rome_prio_2 }
+	add_ideas = ALB_rome_prio_0
+}
+
+ALB_set_rome_prio_1 = {
+	set_variable = { ALB_rome_prio = 1 }
+	if = { limit = { has_idea = ALB_rome_prio_0 } remove_ideas = ALB_rome_prio_0 } if = { limit = { has_idea = ALB_rome_prio_2 } remove_ideas = ALB_rome_prio_2 }
+	add_ideas = ALB_rome_prio_1
+}
+
+ALB_set_rome_prio_2 = {
+	set_variable = { ALB_rome_prio = 2 }
+	if = { limit = { has_idea = ALB_rome_prio_0 } remove_ideas = ALB_rome_prio_0 } if = { limit = { has_idea = ALB_rome_prio_1 } remove_ideas = ALB_rome_prio_1 }
+	add_ideas = ALB_rome_prio_2
+}
+
+ALB_set_repay_0 = {
+	set_variable = { ALB_rome_repay = 0 }
+	if = { limit = { has_idea = ALB_repay_1 } remove_ideas = ALB_repay_1 } if = { limit = { has_idea = ALB_repay_2 } remove_ideas = ALB_repay_2 } if = { limit = { has_idea = ALB_repay_3 } remove_ideas = ALB_repay_3 }
+	
+}
+
+ALB_set_repay_1 = {
+	set_variable = { ALB_rome_repay = 1 }
+	if = { limit = { has_idea = ALB_repay_2 } remove_ideas = ALB_repay_2 } if = { limit = { has_idea = ALB_repay_3 } remove_ideas = ALB_repay_3 }
+	add_ideas = ALB_repay_1
+}
+
+ALB_set_repay_2 = {
+	set_variable = { ALB_rome_repay = 2 }
+	if = { limit = { has_idea = ALB_repay_1 } remove_ideas = ALB_repay_1 } if = { limit = { has_idea = ALB_repay_3 } remove_ideas = ALB_repay_3 }
+	add_ideas = ALB_repay_2
+}
+
+ALB_set_repay_3 = {
+	set_variable = { ALB_rome_repay = 3 }
+	if = { limit = { has_idea = ALB_repay_1 } remove_ideas = ALB_repay_1 } if = { limit = { has_idea = ALB_repay_2 } remove_ideas = ALB_repay_2 }
+	add_ideas = ALB_repay_3
+}
+
+ALB_rome_monthly = {
+	if = {
+		limit = { has_country_flag = ALB_rome_money_active }
+		if = { limit = { check_variable = { ALB_rome_prio = 1 } } add_to_variable = { ALB_rome_debt = 1 } } if = { limit = { check_variable = { ALB_rome_prio = 2 } } add_to_variable = { ALB_rome_debt = 3 } }
+		if = { limit = { check_variable = { ALB_rome_repay = 1 } } subtract_from_variable = { ALB_rome_debt = 2 } } if = { limit = { check_variable = { ALB_rome_repay = 2 } } subtract_from_variable = { ALB_rome_debt = 4 } } if = { limit = { check_variable = { ALB_rome_repay = 3 } } subtract_from_variable = { ALB_rome_debt = 6 } }
+		clamp_variable = { var = ALB_rome_debt min = 0 max = 100 }
+		if = { limit = { check_variable = { ALB_rome_debt < 10 } has_idea = ALB_svea_debt } remove_ideas = ALB_svea_debt }
+		if = {
+			limit = {
+				country_exists = ITA
+				NOT = { has_war_with = ITA }
+				NOT = { is_subject_of = ITA }
+				NOT = { is_in_faction_with = ITA }
+				NOT = { has_country_flag = ALB_rome_ultimatum_cooldown }
+				check_variable = { ALB_rome_debt > 74 }
+			}
+			if = {
+				limit = { check_variable = { ALB_rome_debt > 99 } }
+				country_event = { id = ALB_rome.1 }
+			}
+			else = {
+				random_list = {
+					5 = { country_event = { id = ALB_rome.1 } }
+					95 = { }
+				}
+			}
+		}
+	}
+}

@@ -250,5 +250,105 @@ ideas = {
 			allowed = { original_tag = ALB }
 			modifier = { war_support_factor = 0.1 stability_factor = 0.1 army_attack_factor = 0.05 }
 		}
+		ALB_svea_debt = {
+			picture = generic_economic_crisis
+			allowed = { original_tag = ALB }
+			modifier = { political_power_gain = -0.1 consumer_goods_factor = 0.05 }
+		}
+		ALB_landless_peasants = {
+			picture = generic_agrarian_reform
+			allowed = { original_tag = ALB }
+			modifier = { stability_factor = -0.05 conscription_factor = -0.05 }
+		}
+		ALB_malarial_swamps = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ALB }
+			modifier = { monthly_population = -0.1 attrition = 0.05 }
+		}
+		ALB_no_roads = {
+			picture = generic_build_infrastructure
+			allowed = { original_tag = ALB }
+			modifier = { production_speed_buildings_factor = -0.1 }
+		}
+		ALB_illiteracy = {
+			picture = generic_disjointed_gov
+			allowed = { original_tag = ALB }
+			modifier = { research_speed_factor = -0.1 }
+		}
+		ALB_agrarian_wealth = {
+			picture = generic_agrarian_reform
+			allowed = { original_tag = ALB }
+			modifier = { stability_factor = 0.05 monthly_population = 0.1 conscription_factor = 0.03 }
+		}
+		ALB_ente_agrario = {
+			picture = generic_economic_increase
+			allowed = { original_tag = ALB }
+			modifier = { consumer_goods_factor = -0.05 monthly_population = 0.05 }
+		}
+		ALB_granary_of_the_adriatic = {
+			picture = generic_economic_increase
+			allowed = { original_tag = ALB }
+			modifier = { consumer_goods_factor = -0.05 stability_factor = 0.05 }
+		}
+		ALB_balanced_budget = {
+			picture = generic_mild_economic_recovery
+			allowed = { original_tag = ALB }
+			modifier = { political_power_gain = 0.05 stability_factor = 0.03 }
+		}
+		ALB_financial_independence = {
+			picture = generic_economic_recovery
+			allowed = { original_tag = ALB }
+			modifier = { political_power_gain = 0.1 consumer_goods_factor = -0.05 }
+		}
+		ALB_mining_trust = {
+			picture = generic_industrial_concern_2
+			allowed = { original_tag = ALB }
+			modifier = { local_resources_factor = 0.15 }
+		}
+		ALB_mineral_wealth = {
+			picture = generic_industrial_concern_3
+			allowed = { original_tag = ALB }
+			modifier = { local_resources_factor = 0.1 production_speed_buildings_factor = 0.05 }
+		}
+		ALB_industrial_albania = {
+			picture = generic_improved_industries
+			allowed = { original_tag = ALB }
+			modifier = { industrial_capacity_factory = 0.1 production_speed_buildings_factor = 0.1 }
+		}
+		ALB_self_sufficiency = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = ALB }
+			modifier = { industrial_capacity_factory = 0.05 production_factory_max_efficiency_factor = 0.05 }
+		}
+		ALB_rome_prio_0 = {
+			picture = generic_mild_economic_recovery
+			allowed = { original_tag = ALB }
+			modifier = { stability_factor = 0.03 political_power_gain = 0.05 }
+		}
+		ALB_rome_prio_1 = {
+			picture = generic_economic_increase
+			allowed = { original_tag = ALB }
+			modifier = { production_speed_buildings_factor = 0.05 }
+		}
+		ALB_rome_prio_2 = {
+			picture = generic_industrial_concern_1
+			allowed = { original_tag = ALB }
+			modifier = { production_speed_buildings_factor = 0.15 industrial_capacity_factory = 0.05 stability_factor = -0.03 }
+		}
+		ALB_repay_1 = {
+			picture = generic_economic_crisis
+			allowed = { original_tag = ALB }
+			modifier = { consumer_goods_factor = 0.05 }
+		}
+		ALB_repay_2 = {
+			picture = generic_economic_crisis
+			allowed = { original_tag = ALB }
+			modifier = { consumer_goods_factor = 0.1 }
+		}
+		ALB_repay_3 = {
+			picture = generic_economic_crisis
+			allowed = { original_tag = ALB }
+			modifier = { consumer_goods_factor = 0.15 }
+		}
 	}
 }

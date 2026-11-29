@@ -6,8 +6,9 @@ focus_tree = {
 	}
 	default = no
 	reset_on_civilwar = no
-	continuous_focus_position = { x = 50 y = 1300 }
+	continuous_focus_position = { x = 50 y = 2600 }
 	initial_show_position = { focus = ALB_king_of_albanians }
+	inlay_window = { id = ALB_rome_money_inlay position = { x = 10464 y = 20 } }
 
 	focus = {
 		id = ALB_king_of_albanians
@@ -344,6 +345,7 @@ focus_tree = {
 		completion_reward = {
 			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
 			add_stability = -0.05
+			if = { limit = { has_idea = ALB_landless_peasants } remove_ideas = ALB_landless_peasants }
 		}
 	}
 	focus = {
@@ -503,6 +505,7 @@ focus_tree = {
 			add_political_power = 100
 			add_stability = 0.05
 			add_popularity = { ideology = communism popularity = 0.1 }
+			if = { limit = { has_idea = ALB_landless_peasants } remove_ideas = ALB_landless_peasants }
 		}
 	}
 	focus = {
@@ -737,6 +740,7 @@ focus_tree = {
 			add_stability = -0.05
 			add_manpower = 5000
 			add_popularity = { ideology = democratic popularity = 0.05 }
+			if = { limit = { has_idea = ALB_landless_peasants } remove_ideas = ALB_landless_peasants }
 		}
 	}
 	focus = {
@@ -788,6 +792,8 @@ focus_tree = {
 			add_political_power = 75
 			if = { limit = { country_exists = ITA } add_opinion_modifier = { target = ITA modifier = ALB_hostile } reverse_add_opinion_modifier = { target = ITA modifier = ALB_hostile } }
 			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			if = { limit = { has_idea = ALB_svea_debt } remove_ideas = ALB_svea_debt }
+			custom_effect_tooltip = ALB_debt_minus_30_tt hidden_effect = { add_to_variable = { ALB_rome_debt = -30 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
 		}
 	}
 	focus = {
@@ -2636,6 +2642,808 @@ focus_tree = {
 		completion_reward = {
 			add_ideas = ALB_eternal_shqiperia
 			set_cosmetic_tag = ALB_ILLYRIAN_EMPIRE
+		}
+	}
+	focus = {
+		id = ALB_poorest_kingdom
+		icon = GFX_focus_generic_currency_reforms
+		x = 105
+		y = 0
+		cost = 10
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_gold_franc
+		icon = GFX_focus_ETH_reform_the_currency
+		x = 103
+		y = 1
+		cost = 10
+		prerequisite = { focus = ALB_poorest_kingdom }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_land_cadastre
+		icon = GFX_focus_JAP_central_agricultural_association
+		x = 107
+		y = 1
+		cost = 10
+		prerequisite = { focus = ALB_poorest_kingdom }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ALB_economic_programme
+		icon = GFX_focus_generic_stockpile_currency
+		x = 105
+		y = 2
+		cost = 10
+		prerequisite = { focus = ALB_gold_franc }
+		prerequisite = { focus = ALB_land_cadastre }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_rome_money_question
+		icon = GFX_focus_ITA_greater_italy
+		x = 105
+		y = 3
+		cost = 10
+		prerequisite = { focus = ALB_economic_programme }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			set_country_flag = ALB_rome_money_active
+			set_global_flag = ALB_rome_money_gui
+			custom_effect_tooltip = ALB_rome_money_unlock_tt
+			hidden_effect = { ALB_set_rome_prio_1 = yes }
+		}
+	}
+	focus = {
+		id = ALB_agrarian_question
+		icon = GFX_focus_generic_modernizing_agriculture
+		x = 94
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_rome_money_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_stability = 0.02
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_land_to_the_tiller
+		icon = GFX_focus_generic_agricultural_subsidies
+		x = 92
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_agrarian_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_landless_peasants } remove_ideas = ALB_landless_peasants }
+			add_stability = -0.03
+			add_manpower = 3000
+		}
+	}
+	focus = {
+		id = ALB_draining_myzeqe
+		icon = GFX_focus_SIA_irrigation
+		x = 96
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_agrarian_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_malarial_swamps } remove_ideas = ALB_malarial_swamps }
+			add_manpower = 2000
+		}
+	}
+	focus = {
+		id = ALB_italian_agronomists
+		icon = GFX_focus_generic_modernize_agriculture_2
+		x = 92
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_land_to_the_tiller }
+		prerequisite = { focus = ALB_draining_myzeqe }
+		mutually_exclusive = { focus = ALB_peasant_credit }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_stability = 0.02
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_peasant_credit
+		icon = GFX_focus_PER_national_bank
+		x = 96
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_land_to_the_tiller }
+		prerequisite = { focus = ALB_draining_myzeqe }
+		mutually_exclusive = { focus = ALB_italian_agronomists }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.05
+		}
+	}
+	focus = {
+		id = ALB_olives_of_vlora
+		icon = GFX_focus_ROM_increase_exports
+		x = 92
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_italian_agronomists focus = ALB_peasant_credit }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = ALB_tobacco_of_shkoder
+		icon = GFX_focus_RAJ_tea_exports
+		x = 94
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_italian_agronomists focus = ALB_peasant_credit }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_livestock_exports
+		icon = GFX_focus_ROM_dobrudjan_agricultural_sector
+		x = 96
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_italian_agronomists focus = ALB_peasant_credit }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_manpower = 2000
+			add_stability = 0.02
+		}
+	}
+	focus = {
+		id = ALB_grain_mills
+		icon = GFX_focus_generic_modernize_agriculture_2
+		x = 93
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_olives_of_vlora }
+		prerequisite = { focus = ALB_tobacco_of_shkoder }
+		prerequisite = { focus = ALB_livestock_exports }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_ideas = ALB_agrarian_wealth
+		}
+	}
+	focus = {
+		id = ALB_italian_land_company
+		icon = GFX_focus_ROM_agricultural_powerhouse_of_balkans
+		x = 96
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_olives_of_vlora }
+		prerequisite = { focus = ALB_tobacco_of_shkoder }
+		prerequisite = { focus = ALB_livestock_exports }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_ente_agrario
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_granary_of_the_adriatic
+		icon = GFX_focus_ROM_agricultural_powerhouse_of_balkans
+		x = 93
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_grain_mills }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_granary_of_the_adriatic
+		}
+	}
+	focus = {
+		id = ALB_roads_question
+		icon = GFX_goal_generic_construct_infrastructure
+		x = 100
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_rome_money_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_italian_highways
+		icon = GFX_focus_generic_road_investment
+		x = 98
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_roads_question }
+		mutually_exclusive = { focus = ALB_community_roads }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_community_roads
+		icon = GFX_focus_CHL_expand_southern_infrastructure
+		x = 102
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_roads_question }
+		mutually_exclusive = { focus = ALB_italian_highways }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_durres_port
+		icon = GFX_goal_generic_construct_naval_dockyard
+		x = 100
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_italian_highways focus = ALB_community_roads }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_controlled_by = ROOT } } 44 = { add_extra_state_shared_building_slots = 1 add_building_construction = { type = dockyard level = 1 instant_build = yes } } }
+			navy_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_svea_railway
+		icon = GFX_focus_IRQ_found_the_iraqi_state_railways
+		x = 98
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_durres_port }
+		mutually_exclusive = { focus = ALB_peoples_railway }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_no_roads } remove_ideas = ALB_no_roads }
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_peoples_railway
+		icon = GFX_focus_AST_new_south_wales_government_railways
+		x = 102
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_durres_port }
+		mutually_exclusive = { focus = ALB_svea_railway }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_no_roads } remove_ideas = ALB_no_roads }
+			every_owned_state = { limit = { is_core_of = ROOT } add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_schools_for_all
+		icon = GFX_focus_generic_education
+		x = 100
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_svea_railway focus = ALB_peoples_railway }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_illiteracy } remove_ideas = ALB_illiteracy }
+			add_research_slot = 1
+		}
+	}
+	focus = {
+		id = ALB_tirana_airfield
+		icon = GFX_goal_generic_build_airforce
+		x = 100
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_schools_for_all }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_controlled_by = ROOT } } 44 = { add_building_construction = { type = air_base level = 2 instant_build = yes } } }
+			air_experience = 10
+		}
+	}
+	focus = {
+		id = ALB_bank_in_rome
+		icon = GFX_focus_CHL_strengthen_the_central_bank
+		x = 105
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_rome_money_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_agreement_of_1936
+		icon = GFX_focus_generic_italy_propaganda
+		x = 104
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bank_in_rome }
+		mutually_exclusive = { focus = ALB_own_budget }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_political_power = 50
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_own_budget
+		icon = GFX_focus_hol_abandon_the_gold_standard
+		x = 106
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_bank_in_rome }
+		mutually_exclusive = { focus = ALB_agreement_of_1936 }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_balanced_budget
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_vatra_remittances
+		icon = GFX_focus_PHI_agricultural_migrants_to_hawaii
+		x = 105
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_agreement_of_1936 focus = ALB_own_budget }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_italian_investment_wave
+		icon = GFX_focus_ITA_a_colonial_empire
+		x = 104
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_vatra_remittances }
+		mutually_exclusive = { focus = ALB_balanced_budget }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 2 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 3 add_building_construction = { type = industrial_complex level = 3 instant_build = yes } }
+			add_tech_bonus = { name = ALB_roman_capital_tb bonus = 0.5 uses = 2 category = industry }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_balanced_budget
+		icon = GFX_focus_CHI_promote_national_currency
+		x = 106
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_vatra_remittances }
+		mutually_exclusive = { focus = ALB_italian_investment_wave }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_stability = 0.05
+			add_political_power = 75
+		}
+	}
+	focus = {
+		id = ALB_debt_restructuring
+		icon = GFX_focus_BRA_nationalize_banks
+		x = 105
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_italian_investment_wave focus = ALB_balanced_budget }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			custom_effect_tooltip = ALB_debt_minus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = -15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+			add_political_power = 50
+		}
+	}
+	focus = {
+		id = ALB_financial_independence
+		icon = GFX_focus_ETH_the_state_bank_of_ethiopia
+		x = 105
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_debt_restructuring }
+		available = { check_variable = { ALB_rome_debt < 25 } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_svea_debt } remove_ideas = ALB_svea_debt }
+			add_ideas = ALB_financial_independence
+			custom_effect_tooltip = ALB_debt_minus_10_tt hidden_effect = { add_to_variable = { ALB_rome_debt = -10 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_mining_survey
+		icon = GFX_focus_generic_mineral_prospecting
+		x = 111
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_rome_money_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_kucova_oil
+		icon = GFX_focus_ROM_increased_oil_extraction_efforts
+		x = 109
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_mining_survey }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = oil amount = 2 state = 44 } }
+		}
+	}
+	focus = {
+		id = ALB_chrome_mines
+		icon = GFX_focus_generic_chromium
+		x = 113
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_mining_survey }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = chromium amount = 2 state = 44 } }
+		}
+	}
+	focus = {
+		id = ALB_aipa_concession
+		icon = GFX_focus_INS_work_with_oil_barons
+		x = 108
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_kucova_oil }
+		mutually_exclusive = { focus = ALB_national_oil }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = oil amount = 4 state = 44 } }
+			add_political_power = 25
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_national_oil
+		icon = GFX_focus_PER_nationalize_oil_fields
+		x = 110
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_kucova_oil }
+		mutually_exclusive = { focus = ALB_aipa_concession }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = oil amount = 2 state = 44 } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_ammi_chrome
+		icon = GFX_focus_generic_mining_industry
+		x = 112
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_chrome_mines }
+		mutually_exclusive = { focus = ALB_chrome_cooperatives }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = chromium amount = 4 state = 44 } }
+			add_political_power = 25
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_chrome_cooperatives
+		icon = GFX_focus_generic_coal_mining
+		x = 114
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_chrome_mines }
+		mutually_exclusive = { focus = ALB_ammi_chrome }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = chromium amount = 2 state = 44 } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_vlora_pipeline
+		icon = GFX_goal_generic_oil_refinery
+		x = 109
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_aipa_concession focus = ALB_national_oil }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 50
+			add_fuel = 2000
+		}
+	}
+	focus = {
+		id = ALB_rubik_copper
+		icon = GFX_focus_DEN_expand_ivittuut_mine
+		x = 113
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_ammi_chrome focus = ALB_chrome_cooperatives }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 934 = { is_owned_by = ROOT } } add_resource = { type = steel amount = 2 state = 934 } }
+		}
+	}
+	focus = {
+		id = ALB_selenica_bitumen
+		icon = GFX_focus_ROM_strengthen_oil_exploitation_cooperation
+		x = 109
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_vlora_pipeline }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = oil amount = 2 state = 44 } }
+		}
+	}
+	focus = {
+		id = ALB_bulqize_deposits
+		icon = GFX_focus_CONGO_bakwanga_mine
+		x = 113
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_rubik_copper }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = chromium amount = 2 state = 44 } }
+			if = { limit = { 44 = { is_owned_by = ROOT } } add_resource = { type = aluminium amount = 1 state = 44 } }
+		}
+	}
+	focus = {
+		id = ALB_italian_refinery
+		icon = GFX_focus_PER_increase_oil_sales
+		x = 110
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_selenica_bitumen }
+		mutually_exclusive = { focus = ALB_mining_trust }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = synthetic_refinery size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes } }
+			random_owned_controlled_state = { limit = { free_building_slots = { building = fuel_silo size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = fuel_silo level = 1 instant_build = yes } }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_mining_trust
+		icon = GFX_focus_generic_expand_gold_mining
+		x = 112
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_bulqize_deposits }
+		mutually_exclusive = { focus = ALB_italian_refinery }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_mining_trust
+		}
+	}
+	focus = {
+		id = ALB_mineral_wealth
+		icon = GFX_focus_PER_oil_baron
+		x = 111
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_selenica_bitumen }
+		prerequisite = { focus = ALB_bulqize_deposits }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_mineral_wealth
+		}
+	}
+	focus = {
+		id = ALB_first_workshops
+		icon = GFX_goal_generic_production
+		x = 119
+		y = 4
+		cost = 10
+		prerequisite = { focus = ALB_rome_money_question }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_political_power = 25
+		}
+	}
+	focus = {
+		id = ALB_cement_works
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 117
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_first_workshops }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_textile_mill
+		icon = GFX_focus_generic_industry_1
+		x = 121
+		y = 5
+		cost = 10
+		prerequisite = { focus = ALB_first_workshops }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_italian_factories
+		icon = GFX_focus_generic_industry_2
+		x = 117
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_cement_works }
+		prerequisite = { focus = ALB_textile_mill }
+		mutually_exclusive = { focus = ALB_albanian_artisans }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_1_tt check_variable = { ALB_rome_prio > 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_political_power = 25
+			custom_effect_tooltip = ALB_debt_plus_8_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 8 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_albanian_artisans
+		icon = GFX_focus_generic_industry_3
+		x = 121
+		y = 6
+		cost = 10
+		prerequisite = { focus = ALB_cement_works }
+		prerequisite = { focus = ALB_textile_mill }
+		mutually_exclusive = { focus = ALB_italian_factories }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_stability = 0.03
+		}
+	}
+	focus = {
+		id = ALB_elbasan_arms
+		icon = GFX_goal_generic_construct_mil_factory
+		x = 119
+		y = 7
+		cost = 10
+		prerequisite = { focus = ALB_italian_factories focus = ALB_albanian_artisans }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+		}
+	}
+	focus = {
+		id = ALB_fiat_assembly
+		icon = GFX_focus_generic_truck
+		x = 117
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_elbasan_arms }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 1 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 2 add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+			add_tech_bonus = { name = ALB_fiat_trucks_tb bonus = 0.5 uses = 1 category = motorized_equipment }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_workers_settlements
+		icon = GFX_focus_generic_low_cost_housing
+		x = 119
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_elbasan_arms }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			if = { limit = { has_idea = ALB_malarial_swamps } remove_ideas = ALB_malarial_swamps }
+			add_stability = 0.03
+			add_manpower = 2000
+		}
+	}
+	focus = {
+		id = ALB_mountain_guns
+		icon = GFX_goal_generic_army_artillery
+		x = 121
+		y = 8
+		cost = 10
+		prerequisite = { focus = ALB_elbasan_arms }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+			add_tech_bonus = { name = ALB_mountain_guns_tb bonus = 0.5 uses = 1 category = artillery }
+		}
+	}
+	focus = {
+		id = ALB_industrial_albania
+		icon = GFX_focus_generic_steel_mill
+		x = 119
+		y = 9
+		cost = 10
+		prerequisite = { focus = ALB_workers_settlements }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_industrial_albania
+		}
+	}
+	focus = {
+		id = ALB_roman_war_industry
+		icon = GFX_focus_ITA_ferrea_mole_ferreo_cuore
+		x = 117
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_industrial_albania }
+		mutually_exclusive = { focus = ALB_self_sufficiency }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_2_tt check_variable = { ALB_rome_prio = 2 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 2 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 3 add_building_construction = { type = arms_factory level = 3 instant_build = yes } }
+			custom_effect_tooltip = ALB_debt_plus_15_tt hidden_effect = { add_to_variable = { ALB_rome_debt = 15 } clamp_variable = { var = ALB_rome_debt min = 0 max = 100 } }
+		}
+	}
+	focus = {
+		id = ALB_self_sufficiency
+		icon = GFX_focus_BRA_autarky
+		x = 121
+		y = 10
+		cost = 10
+		prerequisite = { focus = ALB_industrial_albania }
+		mutually_exclusive = { focus = ALB_roman_war_industry }
+		available = { custom_trigger_tooltip = { tooltip = ALB_prio_0_tt check_variable = { ALB_rome_prio = 0 } } }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+		completion_reward = {
+			add_ideas = ALB_self_sufficiency
+			random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } } prioritize = { 44 934 805 } add_extra_state_shared_building_slots = 1 add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
 		}
 	}
 }
