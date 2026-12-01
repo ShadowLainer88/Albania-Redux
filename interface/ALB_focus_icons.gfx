@@ -548,4 +548,14 @@ spriteTypes = {
 		animation = { animationmaskfile = "gfx/interface/goals/ALB/vatra_remittances.dds" animationtexturefile = "gfx/interface/goals/shine_overlay.dds" animationrotation = 90.0 animationlooping = no animationtime = 0.75 animationdelay = 0 animationblendmode = "add" animationtype = "scrolling" animationrotationoffset = { x = 0.0 y = 0.0 } animationtexturescale = { x = 1.0 y = 1.0 } }
 		legacy_lazy_load = no
 	}
+	spriteType = { name = "GFX_idea_ALB_pic_besa" texturefile = "gfx/interface/ideas/ALB/pic_besa.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_economy" texturefile = "gfx/interface/ideas/ALB/pic_economy.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_heavy_loans" texturefile = "gfx/interface/ideas/ALB/pic_heavy_loans.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_illiteracy" texturefile = "gfx/interface/ideas/ALB/pic_illiteracy.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_malaria" texturefile = "gfx/interface/ideas/ALB/pic_malaria.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_no_roads" texturefile = "gfx/interface/ideas/ALB/pic_no_roads.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_own_means" texturefile = "gfx/interface/ideas/ALB/pic_own_means.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_repay_2" texturefile = "gfx/interface/ideas/ALB/pic_repay_2.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_repay_3" texturefile = "gfx/interface/ideas/ALB/pic_repay_3.dds" }
+	spriteType = { name = "GFX_idea_ALB_pic_state" texturefile = "gfx/interface/ideas/ALB/pic_state.dds" }
 }

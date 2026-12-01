@@ -1,5 +1,5 @@
 ALB_economy_dm = {
-	icon = GFX_idea_generic_economic_increase
+	icon = GFX_idea_ALB_pic_economy
 	enable = { always = yes }
 	production_speed_buildings_factor = ALB_dm_build
 	consumer_goods_factor = ALB_dm_cg
@@ -13,7 +13,7 @@ ALB_economy_dm = {
 }
 
 ALB_state_dm = {
-	icon = GFX_idea_generic_pp_unity_bonus
+	icon = GFX_idea_ALB_pic_state
 	enable = { always = yes }
 	stability_factor = ALB_st_stab
 	political_power_factor = ALB_st_pp
@@ -28,14 +28,14 @@ ALB_state_dm = {
 }
 
 ALB_rome_influence_dm = {
-	icon = GFX_idea_generic_economic_crisis
+	icon = GFX_idea_ITA_camicie_nere
 	enable = { always = yes }
 	stability_factor = ALB_infl_stab
 	political_power_factor = ALB_infl_pp
 }
 
 ALB_besa_dm = {
-	icon = GFX_idea_generic_political_support
+	icon = GFX_idea_ALB_pic_besa
 	enable = { always = yes }
 	army_defence_factor = ALB_besa_mod_clans
 	stability_factor = ALB_besa_mod_beys
